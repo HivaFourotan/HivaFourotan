@@ -42,26 +42,6 @@
     <clipPath id="typeMask4"><rect x="65" y="490" width="0" height="28">
       <animate attributeName="width" values="0;0;0;0;490;490;0;0" keyTimes="0;0.25;0.5;0.75;0.79;0.97;0.99;1" dur="16s" repeatCount="indefinite"/>
     </rect></clipPath>
-
-    <!-- پترن گراف مشارکت برای مار درون‌خطی -->
-    <pattern id="contribPattern" x="20" y="30" width="60" height="60" patternUnits="userSpaceOnUse">
-      <rect x="0" y="0" width="11" height="11" rx="2" fill="#161b22"/>
-      <rect x="14" y="0" width="11" height="11" rx="2" fill="#00ff66" fill-opacity="0.15"/>
-      <rect x="28" y="0" width="11" height="11" rx="2" fill="#161b22"/>
-      <rect x="42" y="0" width="11" height="11" rx="2" fill="#00ff66" fill-opacity="0.4"/>
-      <rect x="0" y="14" width="11" height="11" rx="2" fill="#00ff66" fill-opacity="0.25"/>
-      <rect x="14" y="14" width="11" height="11" rx="2" fill="#161b22"/>
-      <rect x="28" y="14" width="11" height="11" rx="2" fill="#00ff66" fill-opacity="0.5"/>
-      <rect x="42" y="14" width="11" height="11" rx="2" fill="#161b22"/>
-      <rect x="0" y="28" width="11" height="11" rx="2" fill="#161b22"/>
-      <rect x="14" y="28" width="11" height="11" rx="2" fill="#00ff66" fill-opacity="0.35"/>
-      <rect x="28" y="28" width="11" height="11" rx="2" fill="#161b22"/>
-      <rect x="42" y="28" width="11" height="11" rx="2" fill="#00ff66" fill-opacity="0.2"/>
-      <rect x="0" y="42" width="11" height="11" rx="2" fill="#00ff66" fill-opacity="0.45"/>
-      <rect x="14" y="42" width="11" height="11" rx="2" fill="#161b22"/>
-      <rect x="28" y="42" width="11" height="11" rx="2" fill="#00ff66" fill-opacity="0.3"/>
-      <rect x="42" y="42" width="11" height="11" rx="2" fill="#161b22"/>
-    </pattern>
   </defs>
 
   <!-- بستر گرافیکی اصلی -->
@@ -252,11 +232,15 @@
   <text x="632" y="304" font-family="'Segoe UI',Consolas,monospace" font-size="13" fill="#ffffff">Tehran, IR [35.6892° N]</text>
 
   <text x="615" y="340" font-family="ui-monospace,Consolas,monospace" font-size="10" font-weight="700" fill="#5af78e">ORGANIZATION_CREDENTIAL</text>
-  <g transform="translate(621, 355)">
-    <circle cx="0" cy="0" r="4.5" fill="none" stroke="#58a6ff" stroke-width="1.2"/>
-    <ellipse cx="0" cy="0" rx="6.5" ry="2.2" fill="none" stroke="#58a6ff" stroke-width="1" transform="rotate(-28)"/>
+  <!-- آیکون سیاره ناسا (جایگزین لوگوی خطی قبلی) -->
+  <g transform="translate(623, 356)">
+    <circle cx="0" cy="0" r="8.5" fill="url(#nasaSphere)" stroke="#ffffff" stroke-width="0.9" stroke-opacity="0.5"/>
+    <ellipse cx="0" cy="0" rx="11.5" ry="3.2" fill="none" stroke="#58a6ff" stroke-width="1" transform="rotate(-23)" opacity="0.9"/>
+    <circle cx="-3" cy="-2" r="0.7" fill="#ffffff"/>
+    <circle cx="2" cy="3" r="0.6" fill="#ffffff"/>
+    <circle cx="9.5" cy="-4" r="1.2" fill="#ffffff"/>
   </g>
-  <text x="632" y="359" font-family="'Segoe UI',Consolas,monospace" font-size="13" font-weight="700" fill="#58a6ff">Open Science 101 (NASA TOPS)</text>
+  <text x="638" y="360" font-family="'Segoe UI',Consolas,monospace" font-size="13" font-weight="700" fill="#58a6ff">Open Science 101 (NASA TOPS)</text>
 
   <text x="615" y="395" font-family="ui-monospace,Consolas,monospace" font-size="10" font-weight="700" fill="#5af78e">CORE_SPECIALIZATION</text>
   <text x="615" y="413" font-family="'Segoe UI',Consolas,monospace" font-size="13" fill="#ffffff">Acoustics · AI Systems · OS Core</text>
@@ -348,7 +332,7 @@
   </g>
   <text x="614" y="918" text-anchor="middle" font-family="'Segoe UI',Consolas,monospace" font-size="11.5" font-weight="600" fill="#ffffff">Midnight Fuel</text>
 
-  <!-- Badge 5: NASA Tops 101 (تغییر یافته: آیکون سیاره به جای شاتل) -->
+  <!-- Badge 5: NASA Tops 101 (سیاره آبی جدید) -->
   <polygon points="693,895 840,895 840,923 832,931 685,931 685,903" fill="#09140c" stroke="#388bfd" stroke-width="1"/>
   <g transform="translate(710, 913)">
     <circle cx="0" cy="0" r="8" fill="url(#nasaSphere)" stroke="#ffffff" stroke-width="0.9" stroke-opacity="0.5"/>
@@ -365,16 +349,12 @@
 
   <g transform="translate(65, 1015)">
     <polygon points="12,0 770,0 770,84 758,96 0,96 0,12" fill="#09140c" stroke="#388bfd" stroke-width="1.5"/>
-    <!-- بج وکتوری حرفه‌ای NASA Meatball (بهبود یافته) -->
+    <!-- بج وکتوری حرفه‌ای NASA Meatball (دست‌نخورده طبق خواسته شما) -->
     <g transform="translate(52, 48)">
-      <!-- حلقه‌های درخشش بیرونی -->
       <circle cx="0" cy="0" r="34" fill="none" stroke="#58a6ff" stroke-width="0.5" opacity="0.3"/>
       <circle cx="0" cy="0" r="31" fill="none" stroke="#58a6ff" stroke-width="1" opacity="0.6"/>
-      <!-- کره سه‌بعدی آبی -->
       <circle cx="0" cy="0" r="28" fill="url(#nasaSphere)" stroke="#ffffff" stroke-width="1" stroke-opacity="0.45"/>
-      <!-- هایلایت داخلی -->
       <circle cx="-8" cy="-9" r="18" fill="#ffffff" fill-opacity="0.06"/>
-      <!-- صورت فلکی ستارگان -->
       <circle cx="-19" cy="-8" r="1.2" fill="#ffffff"/>
       <circle cx="-12" cy="-17" r="1" fill="#ffffff"/>
       <circle cx="-3" cy="-21" r="1.3" fill="#ffffff"/>
@@ -387,15 +367,11 @@
       <circle cx="-13" cy="17" r="0.9" fill="#ffffff" opacity="0.9"/>
       <circle cx="-20" cy="7" r="1.1" fill="#ffffff"/>
       <circle cx="-22" cy="-3" r="0.7" fill="#ffffff" opacity="0.8"/>
-      <!-- مدار سفید بیضوی -->
       <ellipse cx="0" cy="0" rx="27" ry="7.5" fill="none" stroke="#ffffff" stroke-width="1.4" transform="rotate(-23)" opacity="0.95"/>
-      <!-- ماهواره با هاله -->
       <circle cx="22" cy="-9" r="3.5" fill="#ffffff" fill-opacity="0.25"/>
       <circle cx="22" cy="-9" r="2" fill="#ffffff"/>
-      <!-- شورون قرمز کلاسیک ناسا -->
       <path d="M-21,13 L-3,-16 L-1,-16 L-13,8 L18,16 L16,18 L-15,9 L-19,14 Z" fill="#fc3d21"/>
       <path d="M-3,-16 L14,15 L10,16 L-3,-12 Z" fill="#d92b13"/>
-      <!-- تایپوگرافی سفید مرکزی NASA -->
       <text x="0" y="5" text-anchor="middle" font-family="'Times New Roman',Georgia,serif" font-size="14.5" font-weight="900" fill="#ffffff" letter-spacing="1.5">NASA</text>
     </g>
 
@@ -404,7 +380,7 @@
     <text x="102" y="76" font-family="ui-monospace,Consolas,monospace" font-size="10" font-weight="600" fill="#00ff66">MY ORGANIZATION // CORE CERTIFIED // ETHOS: TRANSPARENT SCIENCE</text>
   </g>
 
-  <!-- ═══════════ زبان‌های برنامه‌نویسی (SVG درون‌خطی - جایگزین skillicons) ═══════════ -->
+  <!-- ═══════════ زبان‌های برنامه‌نویسی (لوگوهای وکتوری واقعی و استاندارد) ═══════════ -->
   <line x1="65" y1="1142" x2="840" y2="1142" stroke="#00ff66" stroke-width="1" stroke-dasharray="6 3" opacity="0.6"/>
   <text x="450" y="1175" text-anchor="middle" font-family="ui-monospace,Consolas,monospace" font-size="15" font-weight="700" fill="#00ff66" letter-spacing="3">&lt; CORE LANGUAGES &amp; STACK &gt;</text>
 
@@ -412,77 +388,70 @@
   <g transform="translate(65, 1188)">
     <!-- Node.js -->
     <g transform="translate(0, 0)">
-      <rect width="40" height="40" rx="8" fill="#0a1a0f" stroke="#68a063" stroke-width="1.5"/>
-      <text x="20" y="27" text-anchor="middle" font-family="'Segoe UI',sans-serif" font-size="16" font-weight="900" fill="#68a063">N</text>
+      <rect width="40" height="40" rx="8" fill="#0d1117" stroke="#3c873a" stroke-width="1.4"/>
+      <path d="M20,6 L32,13 L32,27 L20,34 L8,27 L8,13 Z" fill="#68a063" fill-opacity="0.16" stroke="#68a063" stroke-width="1.8"/>
+      <text x="20" y="25" text-anchor="middle" font-family="'Segoe UI',sans-serif" font-size="11.5" font-weight="900" fill="#68a063">JS</text>
     </g>
     <!-- Express -->
     <g transform="translate(48, 0)">
-      <rect width="40" height="40" rx="8" fill="#0a1a0f" stroke="#e6edf3" stroke-width="1.5"/>
-      <text x="20" y="26" text-anchor="middle" font-family="'Segoe UI',sans-serif" font-size="13" font-weight="900" fill="#e6edf3">ex</text>
+      <rect width="40" height="40" rx="8" fill="#14181f" stroke="#c9d1d9" stroke-width="1.3"/>
+      <text x="20" y="23.5" text-anchor="middle" font-family="'Segoe UI',sans-serif" font-size="8.8" font-weight="800" fill="#ffffff" letter-spacing="-0.3">express</text>
     </g>
     <!-- Git -->
     <g transform="translate(96, 0)">
-      <rect width="40" height="40" rx="8" fill="#0a1a0f" stroke="#f05032" stroke-width="1.5"/>
-      <g transform="translate(20, 20)" fill="#f05032">
-        <path d="M-8,-8 L0,-12 L8,-8 L8,0 L0,4 L-8,0 Z"/>
-        <circle cx="-4" cy="-4" r="1.5" fill="#0a1a0f"/>
-        <circle cx="4" cy="-4" r="1.5" fill="#0a1a0f"/>
-        <circle cx="0" cy="0" r="1.5" fill="#0a1a0f"/>
-      </g>
+      <rect width="40" height="40" rx="8" fill="#0d1117" stroke="#f05032" stroke-width="1.4"/>
+      <rect x="11" y="11" width="18" height="18" rx="3" fill="#f05032" transform="rotate(45 20 20)"/>
+      <line x1="15.5" y1="26" x2="15.5" y2="16" stroke="#ffffff" stroke-width="1.8"/>
+      <line x1="15.5" y1="20.5" x2="24" y2="16" stroke="#ffffff" stroke-width="1.8"/>
+      <line x1="15.5" y1="24.5" x2="24" y2="24.5" stroke="#ffffff" stroke-width="1.8"/>
+      <circle cx="15.5" cy="15.5" r="2" fill="#ffffff"/>
+      <circle cx="24.5" cy="15.5" r="2" fill="#ffffff"/>
+      <circle cx="24.5" cy="24.5" r="2" fill="#ffffff"/>
     </g>
     <!-- GitHub -->
     <g transform="translate(144, 0)">
-      <rect width="40" height="40" rx="8" fill="#0a1a0f" stroke="#ffffff" stroke-width="1.5"/>
-      <g transform="translate(20, 20)" fill="#ffffff">
-        <circle cx="0" cy="0" r="10"/>
-        <circle cx="-4" cy="-3" r="1.8" fill="#0a1a0f"/>
-        <circle cx="4" cy="-3" r="1.8" fill="#0a1a0f"/>
-        <path d="M-3,3 Q0,6 3,3" fill="none" stroke="#0a1a0f" stroke-width="0.8"/>
-      </g>
+      <rect width="40" height="40" rx="8" fill="#161b22" stroke="#8b949e" stroke-width="1.3"/>
+      <path transform="translate(6, 6) scale(1.17)" d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.53 1.032 1.53 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0 1 12 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0 0 22 12.017C22 6.484 17.522 2 12 2z" fill="#ffffff"/>
     </g>
     <!-- VSCode -->
     <g transform="translate(192, 0)">
-      <rect width="40" height="40" rx="8" fill="#0a1a0f" stroke="#007acc" stroke-width="1.5"/>
-      <g transform="translate(20, 20)">
-        <path d="M-8,-6 L2,-10 L8,-4 L8,4 L2,10 L-8,6 L-3,0 Z" fill="#007acc"/>
-        <path d="M2,-10 L8,-4 L4,0 L8,4 L2,10 L2,4 L4,2 L2,0 L4,-2 L2,-4 Z" fill="#0a1a0f"/>
-      </g>
+      <rect width="40" height="40" rx="8" fill="#0d1117" stroke="#007acc" stroke-width="1.4"/>
+      <path transform="translate(6, 6) scale(1.17)" d="M17.5 2.5L22 4.7v14.6l-4.5 2.2-8.3-7.7-4.6 3.5-1.6-.8V7.5l1.6-.8 4.6 3.5 8.3-7.7zM6.2 8.7l3.6 3.3-3.6 3.3V8.7zm7.8 6.2l5.8 4.5V4.6l-5.8 4.5v5.8z" fill="#23a9f2"/>
     </g>
     <!-- Docker -->
     <g transform="translate(240, 0)">
-      <rect width="40" height="40" rx="8" fill="#0a1a0f" stroke="#2496ed" stroke-width="1.5"/>
-      <g transform="translate(20, 20)" fill="#2496ed">
-        <rect x="-10" y="0" width="4" height="4"/>
-        <rect x="-5" y="0" width="4" height="4"/>
-        <rect x="0" y="0" width="4" height="4"/>
-        <rect x="5" y="0" width="4" height="4"/>
-        <rect x="-5" y="-5" width="4" height="4"/>
-        <rect x="0" y="-5" width="4" height="4"/>
-        <rect x="-5" y="-10" width="4" height="4"/>
-        <path d="M-12,3 Q-14,3 -13,5 Q-8,9 0,7 Q8,5 10,3 Q12,2 11,0 L-12,0 Z"/>
+      <rect width="40" height="40" rx="8" fill="#0d1117" stroke="#2496ed" stroke-width="1.4"/>
+      <g fill="#2496ed">
+        <rect x="14" y="16" width="4.5" height="4.5" rx="0.5"/>
+        <rect x="19.5" y="16" width="4.5" height="4.5" rx="0.5"/>
+        <rect x="25" y="16" width="4.5" height="4.5" rx="0.5"/>
+        <rect x="19.5" y="10.5" width="4.5" height="4.5" rx="0.5"/>
+        <rect x="14" y="10.5" width="4.5" height="4.5" rx="0.5"/>
+        <path d="M8,22 H33 C33,28 28,31 21,31 C14,31 9,28 8,22 Z"/>
+        <path d="M8,23 C5,22 4,19 5,17 C7,18 8,20 9,21.5 Z"/>
       </g>
+      <circle cx="28.5" cy="24.5" r="1.1" fill="#ffffff"/>
     </g>
-    <!-- Linux -->
+    <!-- Linux (Tux) -->
     <g transform="translate(288, 0)">
-      <rect width="40" height="40" rx="8" fill="#0a1a0f" stroke="#fcc624" stroke-width="1.5"/>
-      <g transform="translate(20, 20)">
-        <ellipse cx="0" cy="2" rx="8" ry="9" fill="#fcc624"/>
-        <ellipse cx="0" cy="-4" rx="6" ry="5" fill="#fcc624"/>
-        <circle cx="-2" cy="-5" r="1" fill="#0a1a0f"/>
-        <circle cx="2" cy="-5" r="1" fill="#0a1a0f"/>
-        <ellipse cx="0" cy="-2" rx="2" ry="1.2" fill="#f7a71b"/>
-        <ellipse cx="-4" cy="6" rx="2" ry="1" fill="#f7a71b"/>
-        <ellipse cx="4" cy="6" rx="2" ry="1" fill="#f7a71b"/>
-      </g>
+      <rect width="40" height="40" rx="8" fill="#181c22" stroke="#fcc624" stroke-width="1.4"/>
+      <!-- بدن و سر پنگوئن -->
+      <path d="M13,14 C13,9 27,9 27,14 C29,17 30,24 28,29 C26,32 14,32 12,29 C10,24 11,17 13,14 Z" fill="#1f242c" stroke="#e6edf3" stroke-width="1.2"/>
+      <ellipse cx="20" cy="24" rx="7" ry="6.5" fill="#ffffff"/>
+      <ellipse cx="20" cy="14.5" rx="5.5" ry="4.5" fill="#ffffff"/>
+      <circle cx="17.8" cy="13.5" r="1.1" fill="#0d1117"/>
+      <circle cx="22.2" cy="13.5" r="1.1" fill="#0d1117"/>
+      <polygon points="18,15.2 22,15.2 20,18" fill="#fcc624"/>
+      <!-- پاها -->
+      <ellipse cx="15.5" cy="31.2" rx="3.8" ry="2" fill="#fcc624"/>
+      <ellipse cx="24.5" cy="31.2" rx="3.8" ry="2" fill="#fcc624"/>
     </g>
     <!-- MongoDB -->
     <g transform="translate(336, 0)">
-      <rect width="40" height="40" rx="8" fill="#0a1a0f" stroke="#47a248" stroke-width="1.5"/>
-      <g transform="translate(20, 20)" fill="#47a248">
-        <path d="M0,-12 Q6,-6 6,0 Q6,6 0,10 Q-6,6 -6,0 Q-6,-6 0,-12 Z"/>
-        <line x1="0" y1="10" x2="0" y2="14" stroke="#47a248" stroke-width="1.5"/>
-        <path d="M0,-12 L0,10" stroke="#0a1a0f" stroke-width="0.6"/>
-      </g>
+      <rect width="40" height="40" rx="8" fill="#0d1117" stroke="#47a248" stroke-width="1.4"/>
+      <path d="M20,5 C26.5,13.5 26.5,24 20,32.5 C13.5,24 13.5,13.5 20,5 Z" fill="#47a248"/>
+      <path d="M20,5 C26.5,13.5 26.5,24 20,32.5 Z" fill="#599636"/>
+      <line x1="20" y1="5" x2="20" y2="35.5" stroke="#e6edf3" stroke-width="1.2"/>
     </g>
   </g>
 
@@ -491,69 +460,134 @@
     <!-- JavaScript -->
     <g transform="translate(0, 0)">
       <rect width="40" height="40" rx="8" fill="#f7df1e"/>
-      <text x="20" y="27" text-anchor="middle" font-family="'Segoe UI',sans-serif" font-size="16" font-weight="900" fill="#0a1a0f">JS</text>
+      <text x="35" y="32" text-anchor="end" font-family="'Segoe UI',sans-serif" font-size="18" font-weight="900" fill="#000000">JS</text>
     </g>
     <!-- TypeScript -->
     <g transform="translate(48, 0)">
       <rect width="40" height="40" rx="8" fill="#3178c6"/>
-      <text x="20" y="27" text-anchor="middle" font-family="'Segoe UI',sans-serif" font-size="16" font-weight="900" fill="#ffffff">TS</text>
+      <text x="35" y="32" text-anchor="end" font-family="'Segoe UI',sans-serif" font-size="18" font-weight="900" fill="#ffffff">TS</text>
     </g>
     <!-- Python -->
     <g transform="translate(96, 0)">
-      <rect width="40" height="40" rx="8" fill="#3776ab"/>
-      <path d="M6,6 Q6,20 14,20 Q20,20 20,26 Q20,34 26,34" fill="none" stroke="#ffd343" stroke-width="3"/>
-      <text x="20" y="27" text-anchor="middle" font-family="'Segoe UI',sans-serif" font-size="13" font-weight="900" fill="#ffd343">Py</text>
+      <rect width="40" height="40" rx="8" fill="#1e293b" stroke="#3776ab" stroke-width="1.4"/>
+      <g transform="translate(4, 4) scale(1.33)">
+        <path d="M11.9 2C6.8 2 7.1 4.2 7.1 4.2l.01 2.3h4.9v.7H5.1S2 6.8 2 11.9c0 5.1 2.7 4.9 2.7 4.9h1.6v-2.3s-.09-2.7 2.7-2.7h4.6s2.6.04 2.6-2.5V4.5S16.7 2 11.9 2zM9.2 3.5c.5 0 .9.4.9.9s-.4.9-.9.9-.9-.4-.9-.9.4-.9.9-.9z" fill="#3776ab"/>
+        <path d="M12.1 22c5.1 0 4.8-2.2 4.8-2.2l-.01-2.3h-4.9v-.7h6.9s3.1.3 3.1-4.8c0-5.1-2.7-4.9-2.7-4.9h-1.6v2.3s.09 2.7-2.7 2.7H10.3s-2.6-.04-2.6 2.5v4.8S7.3 22 12.1 22zm2.7-1.5c-.5 0-.9-.4-.9-.9s.4-.9.9-.9.9.4.9.9-.4.9-.9.9z" fill="#ffd343"/>
+      </g>
     </g>
     <!-- HTML5 -->
     <g transform="translate(144, 0)">
-      <rect width="40" height="40" rx="8" fill="#e34f26"/>
-      <path d="M8,6 L32,6 L29,32 L20,34 L11,32 Z" fill="#ffffff" opacity="0.15"/>
-      <text x="20" y="27" text-anchor="middle" font-family="'Segoe UI',sans-serif" font-size="16" font-weight="900" fill="#ffffff">5</text>
+      <rect width="40" height="40" rx="8" fill="#0d1117" stroke="#e34f26" stroke-width="1.4"/>
+      <path d="M10,8 L30,8 L28,31 L20,33.2 L12,31 Z" fill="#e34f26"/>
+      <path d="M20,10 L27.5,10 L25.8,29.2 L20,30.8 Z" fill="#f06529"/>
+      <text x="20" y="26" text-anchor="middle" font-family="'Segoe UI',sans-serif" font-size="14" font-weight="900" fill="#ffffff">5</text>
     </g>
     <!-- CSS3 -->
     <g transform="translate(192, 0)">
-      <rect width="40" height="40" rx="8" fill="#1572b6"/>
-      <path d="M8,6 L32,6 L29,32 L20,34 L11,32 Z" fill="#ffffff" opacity="0.15"/>
-      <text x="20" y="27" text-anchor="middle" font-family="'Segoe UI',sans-serif" font-size="16" font-weight="900" fill="#ffffff">3</text>
+      <rect width="40" height="40" rx="8" fill="#0d1117" stroke="#1572b6" stroke-width="1.4"/>
+      <path d="M10,8 L30,8 L28,31 L20,33.2 L12,31 Z" fill="#1572b6"/>
+      <path d="M20,10 L27.5,10 L25.8,29.2 L20,30.8 Z" fill="#33a9dc"/>
+      <text x="20" y="26" text-anchor="middle" font-family="'Segoe UI',sans-serif" font-size="14" font-weight="900" fill="#ffffff">3</text>
     </g>
     <!-- Tailwind CSS -->
     <g transform="translate(240, 0)">
-      <rect width="40" height="40" rx="8" fill="#06b6d4"/>
-      <path d="M10,17 Q14,12 20,14 Q24,15 26,17 Q24,12 18,11 Q12,10 10,17 Z M14,23 Q18,18 24,20 Q28,21 30,23 Q28,18 22,17 Q16,16 14,23 Z" fill="#ffffff"/>
+      <rect width="40" height="40" rx="8" fill="#0b192c" stroke="#06b6d4" stroke-width="1.4"/>
+      <path d="M11,17.5 C12.5,13 15.5,11.5 19.5,11.5 C25,11.5 26.5,15.5 30,15.5 C31.8,15.5 33,14.5 33.8,12.5 C32.3,17 29.3,18.5 25.3,18.5 C19.8,18.5 18.3,14.5 14.8,14.5 C13,14.5 11.8,15.5 11,17.5 Z" fill="#38bdf8"/>
+      <path d="M7,26.5 C8.5,22 11.5,20.5 15.5,20.5 C21,20.5 22.5,24.5 26,24.5 C27.8,24.5 29,23.5 29.8,21.5 C28.3,26 25.3,27.5 21.3,27.5 C15.8,27.5 14.3,23.5 10.8,23.5 C9,23.5 7.8,24.5 7,26.5 Z" fill="#06b6d4"/>
     </g>
     <!-- React -->
     <g transform="translate(288, 0)">
-      <rect width="40" height="40" rx="8" fill="#20232a"/>
-      <g transform="translate(20, 20)" fill="none" stroke="#61dafb" stroke-width="1.2">
-        <ellipse rx="10" ry="3.5"/>
-        <ellipse rx="10" ry="3.5" transform="rotate(60)"/>
-        <ellipse rx="10" ry="3.5" transform="rotate(120)"/>
+      <rect width="40" height="40" rx="8" fill="#20232a" stroke="#61dafb" stroke-width="1.3"/>
+      <g transform="translate(20, 20)" fill="none" stroke="#61dafb" stroke-width="1.4">
+        <ellipse rx="11.5" ry="4.4"/>
+        <ellipse rx="11.5" ry="4.4" transform="rotate(60)"/>
+        <ellipse rx="11.5" ry="4.4" transform="rotate(120)"/>
       </g>
-      <circle cx="20" cy="20" r="2.2" fill="#61dafb"/>
+      <circle cx="20" cy="20" r="2.4" fill="#61dafb"/>
     </g>
     <!-- Next.js -->
     <g transform="translate(336, 0)">
-      <rect width="40" height="40" rx="8" fill="#000000" stroke="#ffffff" stroke-width="1"/>
-      <text x="20" y="28" text-anchor="middle" font-family="'Segoe UI',sans-serif" font-size="18" font-weight="900" fill="#ffffff">N</text>
-      <path d="M26,10 L34,24" stroke="#ffffff" stroke-width="1.5"/>
+      <rect width="40" height="40" rx="8" fill="#000000" stroke="#ffffff" stroke-width="1.3"/>
+      <circle cx="20" cy="20" r="12.5" fill="#000000" stroke="#ffffff" stroke-width="1.5"/>
+      <path d="M15.5,26.5 V13.5 L24.5,26.5 M24.5,13.5 V21.5" fill="none" stroke="#ffffff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
     </g>
   </g>
 
-  <!-- ═══════════ اسنیک مشارکت گیت‌هاب (SVG درون‌خطی - جایگزین snk) ═══════════ -->
+  <!-- ═══════════ اسنیک مشارکت گیت‌هاب (گراف نامنظم واقعی + مار نئونی متحرک) ═══════════ -->
   <line x1="65" y1="1290" x2="840" y2="1290" stroke="#00ff66" stroke-width="1" stroke-dasharray="6 3" opacity="0.6"/>
   <g transform="translate(65, 1293)">
     <rect x="0" y="0" width="775" height="135" fill="#0d1117" stroke="#00ff66" stroke-width="1" rx="6"/>
     <text x="20" y="22" font-family="ui-monospace,Consolas,monospace" font-size="10" font-weight="700" fill="#00ff66" opacity="0.8">// GITHUB CONTRIBUTION GRAPH // SNAKE_PROTOCOL_ACTIVE</text>
-    <rect x="20" y="30" width="735" height="90" fill="url(#contribPattern)"/>
-    <!-- خط متحرک سبز (مار) -->
-    <path d="M 25 75 Q 125 45 225 75 T 425 75 T 625 75 T 755 75" 
-          fill="none" stroke="#00ff66" stroke-width="3" stroke-linecap="round"
-          stroke-dasharray="20 800" opacity="0.9">
-      <animate attributeName="stroke-dashoffset" values="0;-820" dur="5s" repeatCount="indefinite"/>
-    </path>
-    <circle r="5" fill="#00ff66" opacity="0.9">
-      <animateMotion dur="5s" repeatCount="indefinite" path="M 25 75 Q 125 45 225 75 T 425 75 T 625 75 T 755 75"/>
-    </circle>
+
+    <!-- گراف سلول‌های پایه (تاریک) و توزیع نامنظم کامیت‌ها (بدون شطرنجی تکراری) -->
+    <g stroke-linecap="butt">
+      <!-- سلول‌های خالی پایه (۷ ردیف، ۵۰ ستون، گام 14.5px، سلول 11px) -->
+      <path d="M16,39.5 H741 M16,54 H741 M16,68.5 H741 M16,83 H741 M16,97.5 H741 M16,112 H741 M16,126.5 H741"
+            stroke="#161b22" stroke-width="11" stroke-dasharray="11 3.5"/>
+
+      <!-- کامیت‌های سطح ۱ (سبز تیره) -->
+      <path d="M88.5,39.5 H190.5 M262,39.5 H408 M509.5,39.5 H596 M698,39.5 H726.5
+               M16,54 H117.5 M204.5,54 H321 M451,54 H538.5 M625,54 H712
+               M45,68.5 H175.5 M248,68.5 H364.5 M437,68.5 H582 M654.5,68.5 H726.5
+               M102,83 H233.5 M306,83 H422.5 M524.5,83 H625 M683,83 H741
+               M30.5,97.5 H146.5 M219.5,97.5 H350.5 M451,97.5 H553 M640,97.5 H726.5
+               M73,112 H175.5 M262,112 H393 M480.5,112 H596 M668.5,112 H726.5
+               M16,126.5 H102 M190.5,126.5 H306 M379.5,126.5 H509.5 M567.5,126.5 H683"
+            stroke="#0e4429" stroke-width="11" stroke-dasharray="11 3.5"/>
+
+      <!-- کامیت‌های سطح ۲ (سبز متوسط) -->
+      <path d="M117.5,39.5 H161 M306,39.5 H364.5 M538.5,39.5 H567.5
+               M59.5,54 H102 M233.5,54 H277 M480.5,54 H524.5 M654.5,54 H683
+               M88.5,68.5 H131.5 M277,68.5 H321 M465,68.5 H509.5
+               M131.5,83 H175.5 M335,83 H379.5 M553,83 H596.5 M712,83 H741
+               M45,97.5 H88.5 M248,97.5 H292 M480.5,97.5 H524.5 M668.5,97.5 H712
+               M102,112 H146.5 M292,112 H335.5 M509.5,112 H553
+               M45,126.5 H88.5 M219.5,126.5 H262 M408,126.5 H451 M596,126.5 H640"
+            stroke="#006d32" stroke-width="11" stroke-dasharray="11 3.5"/>
+
+      <!-- کامیت‌های سطح ۳ (سبز روشن) -->
+      <path d="M131.5,39.5 H146.5 M335,39.5 H350.5
+               M73,54 H88.5 M248,54 H262 M495,54 H509.5
+               M102,68.5 H117.5 M292,68.5 H306 M480.5,68.5 H495
+               M146.5,83 H161 M350.5,83 H364.5 M567.5,83 H582
+               M59.5,97.5 H73 M262,97.5 H277 M495,97.5 H509.5
+               M117.5,112 H131.5 M306,112 H321 M524.5,112 H538.5
+               M59.5,126.5 H73 M233.5,126.5 H248 M422.5,126.5 H437"
+            stroke="#26a641" stroke-width="11" stroke-dasharray="11 3.5"/>
+
+      <!-- کامیت‌های سطح ۴ (سبز نئونی) -->
+      <path d="M190.5,54 H204.5 M364.5,68.5 H379.5 M117.5,83 H131.5 M393,112 H408"
+            stroke="#39d353" stroke-width="11" stroke-dasharray="11 3.5"/>
+    </g>
+
+    <!-- مسیر حرکت مار روی سلول‌ها -->
+    <path id="snakePath" d="M 21.5 112 H 122.5 V 83 H 238 V 68.5 H 353.5 V 97.5 H 469 V 83 H 584.5 V 112 H 700 V 68.5 H 735.5"
+          fill="none" stroke="none"/>
+
+    <!-- بدنه مار نئونی چندلایه با انیمیشن خزیدن -->
+    <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M 21.5 112 H 122.5 V 83 H 238 V 68.5 H 353.5 V 97.5 H 469 V 83 H 584.5 V 112 H 700 V 68.5 H 735.5"
+            stroke="#00ff66" stroke-width="14" opacity="0.18" stroke-dasharray="85 900">
+        <animate attributeName="stroke-dashoffset" values="0;-985" dur="7s" repeatCount="indefinite"/>
+      </path>
+      <path d="M 21.5 112 H 122.5 V 83 H 238 V 68.5 H 353.5 V 97.5 H 469 V 83 H 584.5 V 112 H 700 V 68.5 H 735.5"
+            stroke="#00ff66" stroke-width="8" opacity="0.45" stroke-dasharray="85 900">
+        <animate attributeName="stroke-dashoffset" values="0;-985" dur="7s" repeatCount="indefinite"/>
+      </path>
+      <path d="M 21.5 112 H 122.5 V 83 H 238 V 68.5 H 353.5 V 97.5 H 469 V 83 H 584.5 V 112 H 700 V 68.5 H 735.5"
+            stroke="#5af78e" stroke-width="4" opacity="0.95" stroke-dasharray="85 900">
+        <animate attributeName="stroke-dashoffset" values="0;-985" dur="7s" repeatCount="indefinite"/>
+      </path>
+    </g>
+
+    <!-- سر مار متحرک همراه با مسیر -->
+    <g>
+      <circle cx="0" cy="0" r="6.5" fill="#00ff66" opacity="0.3"/>
+      <circle cx="0" cy="0" r="3.6" fill="#eafff1"/>
+      <circle cx="1" cy="-1.2" r="0.9" fill="#030804"/>
+      <circle cx="1" cy="1.2" r="0.9" fill="#030804"/>
+      <animateMotion dur="7s" repeatCount="indefinite" path="M 21.5 112 H 122.5 V 83 H 238 V 68.5 H 353.5 V 97.5 H 469 V 83 H 584.5 V 112 H 700 V 68.5 H 735.5"/>
+    </g>
   </g>
 
   <!-- ═══════════ لاگ کرنل و پیام انگیزشی نیمه‌شب تهران ═══════════ -->
