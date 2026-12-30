@@ -1,3 +1,9 @@
 <div align="center">
-  <img src="./hiva-os-cyborg.svg" alt="HIVA-OS Cyborg Profile Banner" width="100%" />
+  <a href="
+https://github.com/HivaFourotan
+">
+    <img src="hiva-hero.svg" width="100%" alt="Hiva Fourotan — Software Developer" />
+  </a>
 </div>
+
+
