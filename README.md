@@ -41,14 +41,14 @@
 ## 🧑‍💻 About Me
 
 </div>
-
 ```typescript
 const me = {
   name: "Hiva",
   role: "Developer 🚀",
   location: "Iran 🇮🇷",
+  academics: "NASA 101 Certified 🪐",
   languages: ["JavaScript", "Python", "TypeScript"],
-  hobbies: ["Coding", "Open Source", "Violin 🎻", "High School"],
+  hobbies: ["Coding", "Open Source", "Violin 🎻", "Astrophysics"],
   currentFocus: "HTML - TypeScript - AI",
   funFact: "I won't sleep before the code works"
 };
