@@ -231,7 +231,7 @@
     <rect x="654" y="119" width="12" height="12" rx="2"><animate attributeName="opacity" values="0.3;1;0.3" dur="2.4s" begin="2.00s" repeatCount="indefinite"/></rect>
   </g>
 
-  <!-- ═══ خط ترمینال داینامیک بالا (ترتیب منطقی: BOOT → SYNC → EXEC → READY) ═══ -->
+  <!-- ═══ خط ترمینال داینامیک بالا ═══ -->
   <text x="65" y="510" font-family="ui-monospace,Consolas,monospace" font-size="14" font-weight="700" fill="#00ff66" clip-path="url(#typeMask1)">[BOOT] HIVA-OS kernel initialized · state: STABLE</text>
   <text x="65" y="510" font-family="ui-monospace,Consolas,monospace" font-size="14" font-weight="700" fill="#00ff66" clip-path="url(#typeMask2)">[SYNC] Hiva node link confirmed · core online</text>
   <text x="65" y="510" font-family="ui-monospace,Consolas,monospace" font-size="14" font-weight="700" fill="#00ff66" clip-path="url(#typeMask3)">[EXEC] Telemetry running on NASA TOPS open data</text>
@@ -553,7 +553,17 @@
   <line x1="65" y1="1304" x2="840" y2="1304" stroke="#00ff66" stroke-width="1" stroke-dasharray="6 3" opacity="0.6"/>
   <g transform="translate(0, 0)">
     <rect x="65" y="1310" width="775" height="110" fill="#0d1117" stroke="#00ff66" stroke-width="1" rx="6"/>
-    <text x="84" y="1326" font-family="ui-monospace,Consolas,monospace" font-size="10" font-weight="700" fill="#00ff66" opacity="0.85">//Handmade "Nerd" Snake//</text>
+
+    <!-- Nerd logo + HANDMADE NERD SNAKE -->
+    <g transform="translate(72, 1319)">
+      <circle cx="7" cy="7" r="7" fill="#0d1117" stroke="#00ff66" stroke-width="1"/>
+      <circle cx="4" cy="6" r="2.2" fill="none" stroke="#00ff66" stroke-width="1"/>
+      <circle cx="10" cy="6" r="2.2" fill="none" stroke="#00ff66" stroke-width="1"/>
+      <line x1="6.2" y1="6" x2="7.8" y2="6" stroke="#00ff66" stroke-width="1"/>
+      <path d="M4.5,10 Q7,12.5 9.5,10" fill="none" stroke="#00ff66" stroke-width="1" stroke-linecap="round"/>
+    </g>
+    <text x="92" y="1326" font-family="ui-monospace,Consolas,monospace" font-size="10" font-weight="700" fill="#00ff66" opacity="0.85">HANDMADE NERD SNAKE</text>
+
     <!-- Legend -->
     <g transform="translate(675, 1319)" font-family="ui-monospace,Consolas,monospace" font-size="8" fill="#8b949e">
       <text x="-10" y="6" text-anchor="end">Less</text>
@@ -625,7 +635,7 @@
         <rect x="-8" y="-8" width="16" height="16" rx="4" fill="#39d353" stroke="#0e4429" stroke-width="1.5"/>
         <circle cx="3" cy="-3.5" r="2.2" fill="#ffffff"/>
         <circle cx="4" cy="-3.5" r="1.1" fill="#030804"/>
-        <circle cx="3" cy="3.5" r="2.2" fill="#ffffff"/
+        <circle cx="3" cy="3.5" r="2.2" fill="#ffffff"/>
         <circle cx="4" cy="3.5" r="1.1" fill="#030804"/>
         <rect x="0.5" y="-6" width="6.5" height="5" rx="2" fill="#000000" fill-opacity="0.15" stroke="#000000" stroke-width="1.6"/>
         <rect x="0.5" y="1" width="6.5" height="5" rx="2" fill="#000000" fill-opacity="0.15" stroke="#000000" stroke-width="1.6"/>
@@ -646,7 +656,7 @@
 
     <text x="14" y="54" font-family="ui-monospace,Consolas,monospace" font-size="12" font-weight="700" fill="#00ff66">&gt; KERNEL_LOG // 0xTEH_NIGHT_FALL // PSYCHE_TELEMETRY</text>
 
-    <text x="14" y="82" font-family="'Segoe UI',Consolas,monospace" font-size="13.5" font-weight="600" fill="#e6edf3">“Somewhere after midnight , Tehran, where the only lights left are</text>
+    <text x="14" y="82" font-family="'Segoe UI',Consolas,monospace" font-size="13.5" font-weight="600" fill="#e6edf3">“Somewhere after midnight... Tehran, where the only lights left are</text>
     <text x="14" y="105" font-family="'Segoe UI',Consolas,monospace" font-size="13.5" font-weight="600" fill="#e6edf3">the phosphor glow of terminal screens and restless minds</text>
     <text x="14" y="128" font-family="'Segoe UI',Consolas,monospace" font-size="13.5" font-weight="600" fill="#5af78e">engineering the unknown…”</text>
 
