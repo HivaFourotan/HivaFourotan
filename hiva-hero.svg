@@ -653,7 +653,7 @@
     <!-- محتوای اولیه -->
     <text x="14" y="54" font-family="ui-monospace,Consolas,monospace" font-size="12" font-weight="700" fill="#00ff66">&gt; KERNEL_LOG // 0xTEH_NIGHT_FALL // PSYCHE_TELEMETRY</text>
 
-    <text x="14" y="82" font-family="'Segoe UI',Consolas,monospace" font-size="13.5" font-weight="600" fill="#e6edf3">“Somewhere after midnight in Tehran, where the only lights left are</text>
+    <text x="14" y="82" font-family="'Segoe UI',Consolas,monospace" font-size="13.5" font-weight="600" fill="#e6edf3">“Somewhere after midnight... Tehran, where the only lights left are</text>
     <text x="14" y="105" font-family="'Segoe UI',Consolas,monospace" font-size="13.5" font-weight="600" fill="#e6edf3">the phosphor glow of terminal screens and restless minds</text>
     <text x="14" y="128" font-family="'Segoe UI',Consolas,monospace" font-size="13.5" font-weight="600" fill="#5af78e">engineering the unknown…”</text>
 
