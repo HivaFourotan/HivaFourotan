@@ -395,4 +395,82 @@
 
   <text x="60" y="590" font-family="'Segoe UI',Roboto,Arial,sans-serif" font-size="13" fill="#cbd5e1">I build web applications, explore AI-powered tools &amp; space data,</text>
   <text x="60" y="610" font-family="'Segoe UI',Roboto,Arial,sans-serif" font-size="13" fill="#cbd5e1">and craft clean, efficient code. High school student passionate</text>
-  <text x="60" y="630" font-family="'Segoe UI',Roboto,Arial,sans-serif" font-size="13" fil
+  <text x="60" y="630" font-family="'Segoe UI',Roboto,Arial,sans-serif" font-size="13" fill="#cbd5e1">about open science and violin acoustics.</text>
+  <text x="60" y="665" font-family="'Segoe UI',Roboto,Arial,sans-serif" font-size="12" font-style="italic" fill="#a5f3fc">"Code is my instrument, GitHub is my stage."</text>
+
+  <!-- ستون راست -->
+  <line x1="590" y1="210" x2="590" y2="680" stroke="#38bdf8" stroke-width="1"/>
+  <text x="615" y="238" font-family="'Segoe UI',Roboto,Arial,sans-serif" font-size="12" font-weight="700" fill="#a5f3fc" letter-spacing="1.5">AVAILABLE 2027</text>
+  <line x1="615" y1="250" x2="840" y2="250" stroke="#38bdf8" stroke-width="1"/>
+
+  <text x="615" y="285" font-family="'Segoe UI',Roboto,Arial,sans-serif" font-size="11" font-weight="700" fill="#38bdf8">LOCATION</text>
+  <text x="615" y="303" font-family="'Segoe UI',Roboto,Arial,sans-serif" font-size="13" fill="#cbd5e1">Iran 🇮🇷</text>
+
+  <text x="615" y="340" font-family="'Segoe UI',Roboto,Arial,sans-serif" font-size="11" font-weight="700" fill="#38bdf8">TIMEZONE</text>
+  <text x="615" y="358" font-family="'Segoe UI',Roboto,Arial,sans-serif" font-size="13" fill="#cbd5e1">Asia/Tehran</text>
+
+  <text x="615" y="395" font-family="'Segoe UI',Roboto,Arial,sans-serif" font-size="11" font-weight="700" fill="#38bdf8">HONOR</text>
+  <text x="615" y="413" font-family="'Segoe UI',Roboto,Arial,sans-serif" font-size="13" font-weight="700" fill="#67e8f9">🌟 NASA 101 Award</text>
+
+  <text x="615" y="450" font-family="'Segoe UI',Roboto,Arial,sans-serif" font-size="11" font-weight="700" fill="#38bdf8">FOCUS</text>
+  <text x="615" y="468" font-family="'Segoe UI',Roboto,Arial,sans-serif" font-size="13" fill="#cbd5e1">Web · AI · Astrophysics</text>
+
+  <text x="615" y="505" font-family="'Segoe UI',Roboto,Arial,sans-serif" font-size="11" font-weight="700" fill="#38bdf8">STATUS</text>
+  <text x="615" y="523" font-family="'Segoe UI',Roboto,Arial,sans-serif" font-size="13" fill="#cbd5e1">Ready for 2027 Collab</text>
+
+  <text x="615" y="560" font-family="'Segoe UI',Roboto,Arial,sans-serif" font-size="11" font-weight="700" fill="#38bdf8">LEARNING</text>
+  <text x="615" y="578" font-family="'Segoe UI',Roboto,Arial,sans-serif" font-size="13" fill="#cbd5e1">TypeScript · Deep AI</text>
+
+  <!-- پروژه‌ها -->
+  <line x1="60" y1="710" x2="840" y2="710" stroke="#38bdf8" stroke-width="1"/>
+  <text x="450" y="745" text-anchor="middle" font-family="'Segoe UI',Roboto,Arial,sans-serif" font-size="18" font-weight="700" fill="#a5f3fc">💼 Featured Projects &amp; Accomplishments</text>
+
+  <rect x="60" y="765" width="180" height="44" rx="6" fill="#132333" stroke="#38bdf8" stroke-width="1"/>
+  <text x="150" y="792" text-anchor="middle" font-family="'Segoe UI',Roboto,Arial,sans-serif" font-size="13" font-weight="600" fill="#a5f3fc">🐧 Ubuntu 26.04</text>
+
+  <rect x="255" y="765" width="180" height="44" rx="6" fill="#132333" stroke="#38bdf8" stroke-width="1"/>
+  <text x="345" y="792" text-anchor="middle" font-family="'Segoe UI',Roboto,Arial,sans-serif" font-size="13" font-weight="600" fill="#a5f3fc">🍎 Mac OS 26</text>
+
+  <rect x="450" y="765" width="180" height="44" rx="6" fill="#132333" stroke="#38bdf8" stroke-width="1"/>
+  <text x="540" y="792" text-anchor="middle" font-family="'Segoe UI',Roboto,Arial,sans-serif" font-size="13" font-weight="600" fill="#a5f3fc">🎮 Pixel Games</text>
+
+  <rect x="645" y="765" width="195" height="44" rx="6" fill="#132333" stroke="#67e8f9" stroke-width="1"/>
+  <text x="742" y="792" text-anchor="middle" font-family="'Segoe UI',Roboto,Arial,sans-serif" font-size="13" font-weight="700" fill="#67e8f9">🪐 NASA 101</text>
+
+  <!-- بج‌ها -->
+  <line x1="60" y1="840" x2="840" y2="840" stroke="#38bdf8" stroke-width="1"/>
+  <text x="450" y="875" text-anchor="middle" font-family="'Segoe UI',Roboto,Arial,sans-serif" font-size="18" font-weight="700" fill="#a5f3fc">🏆 Badges &amp; Identity</text>
+
+  <rect x="60" y="895" width="145" height="36" rx="6" fill="#132333" stroke="#38bdf8" stroke-width="1"/>
+  <text x="132" y="918" text-anchor="middle" font-family="'Segoe UI',Roboto,Arial,sans-serif" font-size="12" font-weight="600" fill="#a5f3fc">🎻 Violinist</text>
+
+  <rect x="215" y="895" width="145" height="36" rx="6" fill="#132333" stroke="#38bdf8" stroke-width="1"/>
+  <text x="287" y="918" text-anchor="middle" font-family="'Segoe UI',Roboto,Arial,sans-serif" font-size="12" font-weight="600" fill="#7dd3fc">🎓 Science Lover</text>
+
+  <rect x="370" y="895" width="150" height="36" rx="6" fill="#132333" stroke="#38bdf8" stroke-width="1"/>
+  <text x="445" y="918" text-anchor="middle" font-family="'Segoe UI',Roboto,Arial,sans-serif" font-size="12" font-weight="600" fill="#38bdf8">🚀 Young Dev</text>
+
+  <rect x="530" y="895" width="145" height="36" rx="6" fill="#132333" stroke="#38bdf8" stroke-width="1"/>
+  <text x="602" y="918" text-anchor="middle" font-family="'Segoe UI',Roboto,Arial,sans-serif" font-size="12" font-weight="600" fill="#a5f3fc">☕ Warm Coffee</text>
+
+  <rect x="685" y="895" width="155" height="36" rx="6" fill="#132333" stroke="#67e8f9" stroke-width="1"/>
+  <text x="762" y="918" text-anchor="middle" font-family="'Segoe UI',Roboto,Arial,sans-serif" font-size="12" font-weight="600" fill="#67e8f9">🪐 NASA Certified</text>
+
+  <!-- سازمان -->
+  <line x1="60" y1="960" x2="840" y2="960" stroke="#38bdf8" stroke-width="1"/>
+  <text x="450" y="995" text-anchor="middle" font-family="'Segoe UI',Roboto,Arial,sans-serif" font-size="18" font-weight="700" fill="#a5f3fc">🏢 Our Organization</text>
+
+  <rect x="320" y="1015" width="260" height="42" rx="6" fill="#132333" stroke="#38bdf8" stroke-width="1"/>
+  <text x="450" y="1041" text-anchor="middle" font-family="'Segoe UI',Roboto,Arial,sans-serif" font-size="14" font-weight="600" fill="#a5f3fc">🚀 Karma team</text>
+
+  <text x="450" y="1085" text-anchor="middle" font-family="'Segoe UI',Roboto,Arial,sans-serif" font-size="12" font-style="italic" fill="#94a3b8">💡 Me and my friends built a team — crafting cool projects together!</text>
+
+  <!-- فوتر -->
+  <line x1="60" y1="1125" x2="840" y2="1125" stroke="#38bdf8" stroke-width="1"/>
+  <text x="60" y="1155" font-family="ui-monospace,Consolas,monospace" font-size="12" fill="#38bdf8">
+    <tspan fill="#a5f3fc">$</tspan> Hiva-OS Festive Edition · Celebrating 2027 with code, stars &amp; strings 🎻
+  </text>
+  <circle cx="835" cy="1150" r="4" fill="#38bdf8">
+    <animate attributeName="opacity" values="1;0.15;1" dur="1.4s" repeatCount="indefinite"/>
+  </circle>
+</svg>
