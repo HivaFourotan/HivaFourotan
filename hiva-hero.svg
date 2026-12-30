@@ -42,31 +42,6 @@
     <clipPath id="typeMask4"><rect x="65" y="494" width="0" height="22">
       <animate attributeName="width" values="0;0;0;0;490;490;0;0" keyTimes="0;0.25;0.5;0.75;0.79;0.97;0.99;1" dur="16s" repeatCount="indefinite"/>
     </rect></clipPath>
-
-    <!-- کلیپ کادر گراف برای ورود و خروج روان مار -->
-    <clipPath id="snakeClip">
-      <rect x="65" y="1310" width="775" height="110"/>
-    </clipPath>
-
-    <!-- ماسک بدنه مار (پنجره ۱۱۶ پیکسلی متصل به سر) -->
-    <mask id="snakeBodyMask">
-      <rect x="65" y="1310" width="775" height="110" fill="#000000"/>
-      <path d="M -13.5 1397 H 218.5 V 1353.5 H 334.5 V 1397 H 450.5 V 1339 H 566.5 V 1382.5 H 682.5 V 1411.5 H 914.5"
-            fill="none" stroke="#ffffff" stroke-width="16" stroke-linecap="round" stroke-linejoin="round"
-            stroke-dasharray="116 2000">
-        <animate attributeName="stroke-dashoffset" values="116;-1029.5" dur="9s" repeatCount="indefinite"/>
-      </path>
-    </mask>
-
-    <!-- ماسک خورده‌شدن خانه‌ها توسط مار -->
-    <mask id="eatMask">
-      <rect x="65" y="1310" width="775" height="110" fill="#ffffff"/>
-      <path d="M -13.5 1397 H 218.5 V 1353.5 H 334.5 V 1397 H 450.5 V 1339 H 566.5 V 1382.5 H 682.5 V 1411.5 H 914.5"
-            fill="none" stroke="#000000" stroke-width="15" stroke-linecap="round" stroke-linejoin="round"
-            stroke-dasharray="116 2000">
-        <animate attributeName="stroke-dashoffset" values="116;-1029.5" dur="9s" repeatCount="indefinite"/>
-      </path>
-    </mask>
   </defs>
 
   <!-- بستر گرافیکی اصلی -->
@@ -551,11 +526,11 @@
     </g>
   </g>
 
-  <!-- ═══════════ مار مشارکت گیت‌هاب (کاملاً پیوسته و نرم) ═══════════ -->
+  <!-- ═══════════ گراف مشارکت گیت‌هاب (ثابت، بدون مار و انیمیشن) ═══════════ -->
   <line x1="65" y1="1304" x2="840" y2="1304" stroke="#00ff66" stroke-width="1" stroke-dasharray="6 3" opacity="0.6"/>
   <g transform="translate(0, 0)">
     <rect x="65" y="1310" width="775" height="110" fill="#0d1117" stroke="#00ff66" stroke-width="1" rx="6"/>
-    <text x="84" y="1326" font-family="ui-monospace,Consolas,monospace" font-size="10" font-weight="700" fill="#00ff66" opacity="0.85">// GITHUB CONTRIBUTION GRAPH // SNAKE_PROTOCOL_ACTIVE</text>
+    <text x="84" y="1326" font-family="ui-monospace,Consolas,monospace" font-size="10" font-weight="700" fill="#00ff66" opacity="0.85">// GITHUB CONTRIBUTION GRAPH // ACTIVE_MATRIX</text>
     <!-- Legend -->
     <g transform="translate(675, 1319)" font-family="ui-monospace,Consolas,monospace" font-size="8" fill="#8b949e">
       <text x="-10" y="6" text-anchor="end">Less</text>
@@ -567,105 +542,53 @@
       <text x="48" y="6">More</text>
     </g>
 
-    <!-- شبکه پایه -->
+    <!-- شبکه پایه و خانه‌های مشارکت ثابت -->
     <g stroke-linecap="butt">
       <path d="M97,1339 H806.5 M97,1353.5 H806.5 M97,1368 H806.5 M97,1382.5 H806.5 M97,1397 H806.5 M97,1411.5 H806.5"
             stroke="#161b22" stroke-width="11" stroke-dasharray="11 3.5"/>
-
-      <!-- خانه‌های مشارکت سبز -->
-      <g mask="url(#eatMask)">
-        <path d="M155,1339 H184.5 M271,1339 H329.5 M459,1339 H517.5 M604,1339 H662.5 M748,1339 H777
-                 M97,1353.5 H140.5 M213,1353.5 H285.5 M358,1353.5 H430.5 M503,1353.5 H575.5 M648,1353.5 H735.5
-                 M126.5,1368 H199 M300,1368 H372.5 M445.5,1368 H547.5 M620.5,1368 H693 M763.5,1368 H806.5
-                 M97,1382.5 H169.5 M242,1382.5 H329.5 M401.5,1382.5 H488.5 M561,1382.5 H648 M720.5,1382.5 H792.5
-                 M141,1397 H228 M314.5,1397 H416 M488.5,1397 H575.5 M662.5,1397 H749.5
-                 M112.5,1411.5 H199.5 M285.5,1411.5 H387 M474,1411.5 H561 M648,1411.5 H763.5"
-              stroke="#0e4429" stroke-width="11" stroke-dasharray="11 3.5"/>
-        <path d="M242,1339 H271 M387,1339 H430.5 M590,1339 H618.5
-                 M169.5,1353.5 H198 M329.5,1353.5 H358 M474,1353.5 H503 M705,1353.5 H748
-                 M169.5,1368 H213 M416,1368 H445.5 M532.5,1368 H576
-                 M213,1382.5 H256.5 M343.5,1382.5 H387 M590,1382.5 H633.5 M777,1382.5 H806.5
-                 M169.5,1397 H213 M372.5,1397 H416 M561,1397 H604.5 M720.5,1397 H763.5
-                 M198,1411.5 H241.5 M430.5,1411.5 H474 M590,1411.5 H633.5 M748,1411.5 H792.5"
-              stroke="#006d32" stroke-width="11" stroke-dasharray="11 3.5"/>
-        <path d="M256.5,1339 H271 M401.5,1339 H416
-                 M184,1353.5 H198 M343.5,1353.5 H358 M488.5,1353.5 H503
-                 M184,1368 H198 M430.5,1368 H445.5 M547.5,1368 H561
-                 M227.5,1382.5 H242 M358,1382.5 H372.5 M604.5,1382.5 H618.5
-                 M184,1397 H198 M387,1397 H401.5 M575.5,1397 H590
-                 M213,1411.5 H227.5 M445.5,1411.5 H459 M604.5,1411.5 H618.5"
-              stroke="#26a641" stroke-width="11" stroke-dasharray="11 3.5"/>
-        <path d="M271,1353.5 H285.5 M213,1382.5 H227.5 M459,1411.5 H474 M633.5,1382.5 H648"
-              stroke="#39d353" stroke-width="11" stroke-dasharray="11 3.5"/>
-      </g>
-    </g>
-
-    <!-- مار متصل و پیوسته -->
-    <g clip-path="url(#snakeClip)">
-      <!-- بدنه سلولی ثابت که با ماسک متحرک نمایش داده می‌شود -->
-      <g mask="url(#snakeBodyMask)" fill="none" stroke-linejoin="round" stroke-linecap="round">
-        <path d="M -13.5 1397 H 218.5 V 1353.5 H 334.5 V 1397 H 450.5 V 1339 H 566.5 V 1382.5 H 682.5 V 1411.5 H 914.5"
-              stroke="#0e4429" stroke-width="14" stroke-dasharray="11 3.5"/>
-        <path d="M -13.5 1397 H 218.5 V 1353.5 H 334.5 V 1397 H 450.5 V 1339 H 566.5 V 1382.5 H 682.5 V 1411.5 H 914.5"
-              stroke="#26a641" stroke-width="10" stroke-dasharray="11 3.5"/>
-        <path d="M -13.5 1397 H 218.5 V 1353.5 H 334.5 V 1397 H 450.5 V 1339 H 566.5 V 1382.5 H 682.5 V 1411.5 H 914.5"
-              stroke="#39d353" stroke-width="6" stroke-dasharray="11 3.5"/>
-        <path d="M -13.5 1397 H 218.5 V 1353.5 H 334.5 V 1397 H 450.5 V 1339 H 566.5 V 1382.5 H 682.5 V 1411.5 H 914.5"
-              stroke="#eafff1" stroke-width="2.2" stroke-dasharray="3 11.5"/>
-      </g>
-
-      <!-- سر مار دقیقاً هم‌گام با لبه جلویی ماسک -->
-      <g>
-        <animateMotion dur="9s" repeatCount="indefinite" rotate="auto"
-                       path="M -13.5 1397 H 218.5 V 1353.5 H 334.5 V 1397 H 450.5 V 1339 H 566.5 V 1382.5 H 682.5 V 1411.5 H 914.5"/>
-        <!-- بدن سر -->
-        <rect x="-8" y="-8" width="16" height="16" rx="4.5" fill="#26a641" stroke="#0e4429" stroke-width="1.5"/>
-        <rect x="-5.5" y="-5.5" width="11" height="11" rx="3" fill="#39d353"/>
-
-        <!-- عینک مشکی ضخیم با برق سفید -->
-        <rect x="-1" y="-6.2" width="9" height="5" rx="2" fill="#050505" stroke="#000000" stroke-width="0.8"/>
-        <rect x="-1" y="1.2" width="9" height="5" rx="2" fill="#050505" stroke="#000000" stroke-width="0.8"/>
-        <rect x="8" y="-1" width="2" height="2" rx="1" fill="#000000"/>
-        <rect x="-5" y="-4.5" width="4" height="1.5" rx="0.7" fill="#000000"/>
-        <rect x="-5" y="3" width="4" height="1.5" rx="0.7" fill="#000000"/>
-        <line x1="0.5" y1="-5.2" x2="3.5" y2="-3.2" stroke="#ffffff" stroke-width="1.4" stroke-linecap="round"/>
-        <line x1="4.5" y1="-4.6" x2="5.5" y2="-3.9" stroke="#ffffff" stroke-width="1" stroke-linecap="round" opacity="0.9"/>
-        <line x1="0.5" y1="2.2" x2="3.5" y2="4.2" stroke="#ffffff" stroke-width="1.4" stroke-linecap="round"/>
-        <line x1="4.5" y1="2.8" x2="5.5" y2="3.5" stroke="#ffffff" stroke-width="1" stroke-linecap="round" opacity="0.9"/>
-
-        <!-- زبان دوشاخه -->
-        <path d="M 8.5,0 L 13,0 M 13,0 L 15.5,-2 M 13,0 L 15.5,2" fill="none" stroke="#ff3b3b" stroke-width="1.4" stroke-linecap="round"/>
-      </g>
+      <path d="M155,1339 H184.5 M271,1339 H329.5 M459,1339 H517.5 M604,1339 H662.5 M748,1339 H777
+               M97,1353.5 H140.5 M213,1353.5 H285.5 M358,1353.5 H430.5 M503,1353.5 H575.5 M648,1353.5 H735.5
+               M126.5,1368 H199 M300,1368 H372.5 M445.5,1368 H547.5 M620.5,1368 H693 M763.5,1368 H806.5
+               M97,1382.5 H169.5 M242,1382.5 H329.5 M401.5,1382.5 H488.5 M561,1382.5 H648 M720.5,1382.5 H792.5
+               M141,1397 H228 M314.5,1397 H416 M488.5,1397 H575.5 M662.5,1397 H749.5
+               M112.5,1411.5 H199.5 M285.5,1411.5 H387 M474,1411.5 H561 M648,1411.5 H763.5"
+            stroke="#0e4429" stroke-width="11" stroke-dasharray="11 3.5"/>
+      <path d="M242,1339 H271 M387,1339 H430.5 M590,1339 H618.5
+               M169.5,1353.5 H198 M329.5,1353.5 H358 M474,1353.5 H503 M705,1353.5 H748
+               M169.5,1368 H213 M416,1368 H445.5 M532.5,1368 H576
+               M213,1382.5 H256.5 M343.5,1382.5 H387 M590,1382.5 H633.5 M777,1382.5 H806.5
+               M169.5,1397 H213 M372.5,1397 H416 M561,1397 H604.5 M720.5,1397 H763.5
+               M198,1411.5 H241.5 M430.5,1411.5 H474 M590,1411.5 H633.5 M748,1411.5 H792.5"
+            stroke="#006d32" stroke-width="11" stroke-dasharray="11 3.5"/>
+      <path d="M256.5,1339 H271 M401.5,1339 H416
+               M184,1353.5 H198 M343.5,1353.5 H358 M488.5,1353.5 H503
+               M184,1368 H198 M430.5,1368 H445.5 M547.5,1368 H561
+               M227.5,1382.5 H242 M358,1382.5 H372.5 M604.5,1382.5 H618.5
+               M184,1397 H198 M387,1397 H401.5 M575.5,1397 H590
+               M213,1411.5 H227.5 M445.5,1411.5 H459 M604.5,1411.5 H618.5"
+            stroke="#26a641" stroke-width="11" stroke-dasharray="11 3.5"/>
+      <path d="M271,1353.5 H285.5 M213,1382.5 H227.5 M459,1411.5 H474 M633.5,1382.5 H648"
+            stroke="#39d353" stroke-width="11" stroke-dasharray="11 3.5"/>
     </g>
   </g>
 
-  <!-- ═══════════ CMD (تم سایبورگ، ساده، بدون دکمه‌های پنجره) ═══════════ -->
+  <!-- ═══════════ CMD ساده (فقط عنوان ادمینیستور و محتوای اولیه، بدون موارد اضافه) ═══════════ -->
   <g transform="translate(65, 1440)">
     <rect x="0" y="0" width="775" height="170" rx="6" fill="#050a06" stroke="#00ff66" stroke-width="1.5"/>
     <!-- نوار عنوان -->
     <rect x="0" y="0" width="775" height="26" fill="#0a1c0e"/>
     <line x1="0" y1="26" x2="775" y2="26" stroke="#00ff66" stroke-width="0.8" opacity="0.6"/>
     <text x="12" y="18" font-family="Consolas,monospace" font-size="12" font-weight="900" fill="#00ff66">&gt;_</text>
-    <text x="38" y="18" font-family="ui-monospace,Consolas,monospace" font-size="11" font-weight="700" fill="#00ff66">ADMINISTRATOR: COMMAND PROMPT // HIVA-OS</text>
+    <text x="38" y="18" font-family="ui-monospace,Consolas,monospace" font-size="11" font-weight="700" fill="#00ff66">Administrator: Command Prompt</text>
 
-    <!-- محتوا -->
-    <text x="14" y="48" font-family="Consolas,monospace" font-size="11" fill="#8b949e">Microsoft Windows [Version 10.0.22631]</text>
+    <!-- محتوای اولیه -->
+    <text x="14" y="54" font-family="ui-monospace,Consolas,monospace" font-size="12" font-weight="700" fill="#00ff66">&gt; KERNEL_LOG // 0xTEH_NIGHT_FALL // PSYCHE_TELEMETRY</text>
 
-    <text x="14" y="68" font-family="Consolas,monospace" font-size="12" font-weight="600">
-      <tspan fill="#cccccc">C:\Windows\System32&gt;</tspan>
-      <tspan fill="#00ff66" font-weight="700"> KERNEL_LOG // 0xTEH_NIGHT_FALL // PSYCHE_TELEMETRY</tspan>
-    </text>
+    <text x="14" y="82" font-family="'Segoe UI',Consolas,monospace" font-size="13.5" font-weight="600" fill="#e6edf3">“Somewhere after midnight in Tehran, where the only lights left are</text>
+    <text x="14" y="105" font-family="'Segoe UI',Consolas,monospace" font-size="13.5" font-weight="600" fill="#e6edf3">the phosphor glow of terminal screens and restless minds</text>
+    <text x="14" y="128" font-family="'Segoe UI',Consolas,monospace" font-size="13.5" font-weight="600" fill="#5af78e">engineering the unknown…”</text>
 
-    <text x="14" y="88" font-family="Consolas,monospace" font-size="12.5" fill="#e6edf3">“Somewhere after midnight in Tehran, where the only lights left are</text>
-    <text x="14" y="106" font-family="Consolas,monospace" font-size="12.5" fill="#e6edf3">the phosphor glow of terminal screens and restless minds</text>
-    <text x="14" y="124" font-family="Consolas,monospace" font-size="12.5" font-weight="700" fill="#5af78e">engineering the unknown…”</text>
-
-    <text x="14" y="144" font-family="Consolas,monospace" font-size="11" fill="#8b949e">[DAEMON] Core load: NOMINAL | Thermal: STABLE | Ambition: LIMITLESS | Mode: AUTONOMOUS</text>
-
-    <text x="14" y="164" font-family="Consolas,monospace" font-size="12" fill="#cccccc">C:\Users\Hiva&gt;</text>
-    <rect x="130" y="151" width="7" height="15" fill="#cccccc">
-      <animate attributeName="opacity" values="1;0;1" dur="0.9s" repeatCount="indefinite"/>
-    </rect>
+    <text x="14" y="154" font-family="ui-monospace,Consolas,monospace" font-size="11" fill="#8b949e">[DAEMON] Core load: NOMINAL | Thermal: STABLE | Ambition: LIMITLESS | Mode: AUTONOMOUS</text>
   </g>
 
   <!-- فوتر سیستمی بنر -->
