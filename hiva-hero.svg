@@ -48,36 +48,6 @@
   <rect width="900" height="1680" fill="url(#cyborgDeepBg)"/>
   <rect width="900" height="1680" fill="url(#pcbGrid)"/>
 
-  <!-- ═══ ماتریکس رین چندلایه و حرفه‌ای (پارالاکس سبک و بدون لگ) ═══ -->
-  <g font-family="ui-monospace,Consolas,monospace" font-weight="700">
-    <!-- لایه دور (عمق کم‌نور و آهسته) -->
-    <g font-size="11" fill="#00ff66" opacity="0.18">
-      <g><rect x="26" y="-120" width="1.5" height="135" fill="url(#matrixTrail)"/><text x="22" y="0">0<tspan x="22" dy="14">F</tspan><tspan x="22" dy="14">1</tspan><tspan x="22" dy="14">A</tspan><tspan x="22" dy="14">9</tspan><tspan x="22" dy="14">0</tspan><tspan x="22" dy="14">C</tspan><tspan x="22" dy="14" fill="#d9ffe8">1</tspan></text><animateTransform attributeName="transform" type="translate" from="0,-220" to="0,1740" dur="15s" repeatCount="indefinite"/></g>
-      <g><rect x="122" y="-120" width="1.5" height="135" fill="url(#matrixTrail)"/><text x="118" y="0">1<tspan x="118" dy="14">E</tspan><tspan x="118" dy="14">0</tspan><tspan x="118" dy="14">7</tspan><tspan x="118" dy="14">B</tspan><tspan x="118" dy="14">0</tspan><tspan x="118" dy="14" fill="#d9ffe8">F</tspan></text><animateTransform attributeName="transform" type="translate" from="0,-540" to="0,1740" dur="16.5s" repeatCount="indefinite"/></g>
-      <g><rect x="242" y="-120" width="1.5" height="135" fill="url(#matrixTrail)"/><text x="238" y="0">A<tspan x="238" dy="14">0</tspan><tspan x="238" dy="14">1</tspan><tspan x="238" dy="14">D</tspan><tspan x="238" dy="14">3</tspan><tspan x="238" dy="14">1</tspan><tspan x="238" dy="14" fill="#d9ffe8">9</tspan></text><animateTransform attributeName="transform" type="translate" from="0,-320" to="0,1740" dur="14.2s" repeatCount="indefinite"/></g>
-      <g><rect x="448" y="-120" width="1.5" height="135" fill="url(#matrixTrail)"/><text x="444" y="0">0<tspan x="444" dy="14">1</tspan><tspan x="444" dy="14">C</tspan><tspan x="444" dy="14">0</tspan><tspan x="444" dy="14">F</tspan><tspan x="444" dy="14">7</tspan><tspan x="444" dy="14" fill="#d9ffe8">E</tspan></text><animateTransform attributeName="transform" type="translate" from="0,-680" to="0,1740" dur="15.8s" repeatCount="indefinite"/></g>
-      <g><rect x="692" y="-120" width="1.5" height="135" fill="url(#matrixTrail)"/><text x="688" y="0">9<tspan x="688" dy="14">A</tspan><tspan x="688" dy="14">0</tspan><tspan x="688" dy="14">1</tspan><tspan x="688" dy="14">E</tspan><tspan x="688" dy="14">4</tspan><tspan x="688" dy="14" fill="#d9ffe8">0</tspan></text><animateTransform attributeName="transform" type="translate" from="0,-410" to="0,1740" dur="14.6s" repeatCount="indefinite"/></g>
-      <g><rect x="818" y="-120" width="1.5" height="135" fill="url(#matrixTrail)"/><text x="814" y="0">1<tspan x="814" dy="14">0</tspan><tspan x="814" dy="14">B</tspan><tspan x="814" dy="14">8</tspan><tspan x="814" dy="14">1</tspan><tspan x="814" dy="14">C</tspan><tspan x="814" dy="14" fill="#d9ffe8">7</tspan></text><animateTransform attributeName="transform" type="translate" from="0,-190" to="0,1740" dur="16s" repeatCount="indefinite"/></g>
-    </g>
-
-    <!-- لایه میانی -->
-    <g font-size="13" fill="#00ff66" opacity="0.32">
-      <g><rect x="68" y="-135" width="2" height="150" fill="url(#matrixTrail)"/><text x="63" y="0">1<tspan x="63" dy="16">0</tspan><tspan x="63" dy="16">E</tspan><tspan x="63" dy="16">9</tspan><tspan x="63" dy="16">0</tspan><tspan x="63" dy="16">A</tspan><tspan x="63" dy="16">1</tspan><tspan x="63" dy="16" fill="#e8fff0">F</tspan></text><animateTransform attributeName="transform" type="translate" from="0,-420" to="0,1740" dur="11.4s" repeatCount="indefinite"/></g>
-      <g><rect x="182" y="-135" width="2" height="150" fill="url(#matrixTrail)"/><text x="177" y="0">0<tspan x="177" dy="16">F</tspan><tspan x="177" dy="16">1</tspan><tspan x="177" dy="16">C</tspan><tspan x="177" dy="16">0</tspan><tspan x="177" dy="16">5</tspan><tspan x="177" dy="16" fill="#e8fff0">D</tspan></text><animateTransform attributeName="transform" type="translate" from="0,-160" to="0,1740" dur="12.6s" repeatCount="indefinite"/></g>
-      <g><rect x="336" y="-135" width="2" height="150" fill="url(#matrixTrail)"/><text x="331" y="0">7<tspan x="331" dy="16">1</tspan><tspan x="331" dy="16">0</tspan><tspan x="331" dy="16">B</tspan><tspan x="331" dy="16">1</tspan><tspan x="331" dy="16">E</tspan><tspan x="331" dy="16" fill="#e8fff0">0</tspan></text><animateTransform attributeName="transform" type="translate" from="0,-600" to="0,1740" dur="10.9s" repeatCount="indefinite"/></g>
-      <g><rect x="536" y="-135" width="2" height="150" fill="url(#matrixTrail)"/><text x="531" y="0">0<tspan x="531" dy="16">1</tspan><tspan x="531" dy="16">D</tspan><tspan x="531" dy="16">0</tspan><tspan x="531" dy="16">F</tspan><tspan x="531" dy="16">9</tspan><tspan x="531" dy="16" fill="#e8fff0">A</tspan></text><animateTransform attributeName="transform" type="translate" from="0,-290" to="0,1740" dur="12.1s" repeatCount="indefinite"/></g>
-      <g><rect x="748" y="-135" width="2" height="150" fill="url(#matrixTrail)"/><text x="743" y="0">1<tspan x="743" dy="16">C</tspan><tspan x="743" dy="16">0</tspan><tspan x="743" dy="16">A</tspan><tspan x="743" dy="16">1</tspan><tspan x="743" dy="16">3</tspan><tspan x="743" dy="16" fill="#e8fff0">E</tspan></text><animateTransform attributeName="transform" type="translate" from="0,-510" to="0,1740" dur="11.2s" repeatCount="indefinite"/></g>
-    </g>
-
-    <!-- لایه جلو (تیز، پرکنتراست و سریع‌تر) -->
-    <g font-size="14" fill="#00ff66" opacity="0.48">
-      <g><rect x="14" y="-140" width="2.2" height="160" fill="url(#matrixTrail)"/><text x="9" y="0">1<tspan x="9" dy="17">A</tspan><tspan x="9" dy="17">0</tspan><tspan x="9" dy="17">F</tspan><tspan x="9" dy="17">1</tspan><tspan x="9" dy="17">7</tspan><tspan x="9" dy="17" fill="#f0fff5">X</tspan></text><animateTransform attributeName="transform" type="translate" from="0,-180" to="0,1740" dur="8.6s" repeatCount="indefinite"/></g>
-      <g><rect x="290" y="-140" width="2.2" height="160" fill="url(#matrixTrail)"/><text x="285" y="0">0<tspan x="285" dy="17">1</tspan><tspan x="285" dy="17">E</tspan><tspan x="285" dy="17">0</tspan><tspan x="285" dy="17">9</tspan><tspan x="285" dy="17">C</tspan><tspan x="285" dy="17" fill="#f0fff5">1</tspan></text><animateTransform attributeName="transform" type="translate" from="0,-460" to="0,1740" dur="9.4s" repeatCount="indefinite"/></g>
-      <g><rect x="615" y="-140" width="2.2" height="160" fill="url(#matrixTrail)"/><text x="610" y="0">1<tspan x="610" dy="17">0</tspan><tspan x="610" dy="17">C</tspan><tspan x="610" dy="17">1</tspan><tspan x="610" dy="17">F</tspan><tspan x="610" dy="17">0</tspan><tspan x="610" dy="17" fill="#f0fff5">9</tspan></text><animateTransform attributeName="transform" type="translate" from="0,-310" to="0,1740" dur="9.0s" repeatCount="indefinite"/></g>
-      <g><rect x="880" y="-140" width="2.2" height="160" fill="url(#matrixTrail)"/><text x="875" y="0">0<tspan x="875" dy="17">F</tspan><tspan x="875" dy="17">1</tspan><tspan x="875" dy="17">E</tspan><tspan x="875" dy="17">0</tspan><tspan x="875" dy="17">D</tspan><tspan x="875" dy="17" fill="#f0fff5">1</tspan></text><animateTransform attributeName="transform" type="translate" from="0,-240" to="0,1740" dur="8.4s" repeatCount="indefinite"/></g>
-    </g>
-  </g>
-
   <!-- اسکنر پرتو لیزری رادار HUD -->
   <line x1="30" y1="0" x2="870" y2="0" stroke="#00ff66" stroke-width="1.8" opacity="0.35">
     <animate attributeName="y1" values="180;1620;180" dur="11s" repeatCount="indefinite"/>
@@ -408,14 +378,13 @@
   <text x="450" y="1175" text-anchor="middle" font-family="ui-monospace,Consolas,monospace" font-size="15" font-weight="700" fill="#00ff66" letter-spacing="3">&lt; CORE LANGUAGES &amp; STACK &gt;</text>
 
   <g font-family="ui-monospace,Consolas,monospace" font-size="12" font-weight="700" fill="#e6edf3">
-<img src="https://skillicons.dev/icons?i=nodejs,express,git,github,vscode,docker,linux,mongodb&theme=dark&perline=8" />
-    <img src="https://skillicons.dev/icons?i=js,ts,python,html,css,tailwind,react,nextjs&theme=dark&perline=8" />
+    <image href="https://skillicons.dev/icons?i=nodejs,express,git,github,vscode,docker,linux,mongodb&amp;theme=dark&amp;perline=8" x="65" y="1188" width="384" height="48"/>
+    <image href="https://skillicons.dev/icons?i=js,ts,python,html,css,tailwind,react,nextjs&amp;theme=dark&amp;perline=8" x="65" y="1240" width="384" height="48"/>
   </g>
 
   <!-- ═══════════ اسنیک مشارکت گیت‌هاب (Pure-SVG سبک و متحرک) ═══════════ -->
   <line x1="65" y1="1290" x2="840" y2="1290" stroke="#00ff66" stroke-width="1" stroke-dasharray="6 3" opacity="0.6"/>
-<div align="center"> <img src="https://raw.githubusercontent.com/platane/snk/output/github-contribution-grid-snake-dark.svg" width="100%" /> </div>
-  </g>
+  <image href="https://raw.githubusercontent.com/platane/snk/output/github-contribution-grid-snake-dark.svg" x="65" y="1293" width="775" height="135" preserveAspectRatio="xMidYMid meet"/>
 
   <!-- ═══════════ لاگ کرنل و پیام انگیزشی نیمه‌شب تهران ═══════════ -->
   <g transform="translate(65, 1435)">
