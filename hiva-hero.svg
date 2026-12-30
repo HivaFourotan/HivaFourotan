@@ -1,12 +1,27 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="900" height="1400" viewBox="0 0 900 1400">
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="1680" viewBox="0 0 900 1680">
   <defs>
     <!-- پس‌زمینه عمیق سایبورگ -->
     <linearGradient id="cyborgDeepBg" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0%" stop-color="#040905"/>
-      <stop offset="35%" stop-color="#08140a"/>
-      <stop offset="70%" stop-color="#08140a"/>
-      <stop offset="100%" stop-color="#030704"/>
+      <stop offset="0%" stop-color="#030804"/>
+      <stop offset="35%" stop-color="#07130a"/>
+      <stop offset="70%" stop-color="#07130a"/>
+      <stop offset="100%" stop-color="#020603"/>
     </linearGradient>
+
+    <!-- گرادیان دنباله ماتریکس رین (بدون لگ و بدون فیلتر سنگین) -->
+    <linearGradient id="matrixTrail" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#00ff66" stop-opacity="0"/>
+      <stop offset="65%" stop-color="#00cc52" stop-opacity="0.22"/>
+      <stop offset="92%" stop-color="#00ff66" stop-opacity="0.58"/>
+      <stop offset="100%" stop-color="#eafff1" stop-opacity="0.9"/>
+    </linearGradient>
+
+    <!-- گرادیان سه‌بعدی کره ناسا -->
+    <radialGradient id="nasaSphere" cx="35%" cy="30%" r="68%">
+      <stop offset="0%" stop-color="#1d65e0"/>
+      <stop offset="55%" stop-color="#0b3d91"/>
+      <stop offset="100%" stop-color="#051b42"/>
+    </radialGradient>
 
     <!-- شبکه مدار و تله‌متری سایبورگ -->
     <pattern id="pcbGrid" width="36" height="36" patternUnits="userSpaceOnUse">
@@ -30,54 +45,44 @@
   </defs>
 
   <!-- بستر گرافیکی اصلی -->
-  <rect width="900" height="1400" fill="url(#cyborgDeepBg)"/>
-  <rect width="900" height="1400" fill="url(#pcbGrid)"/>
+  <rect width="900" height="1680" fill="url(#cyborgDeepBg)"/>
+  <rect width="900" height="1680" fill="url(#pcbGrid)"/>
 
-  <!-- ═══ ماتریکس رین (Matrix Rain) تقویت‌شده در پس‌زمینه ═══ -->
-  <g font-family="ui-monospace,Consolas,monospace" font-size="14" font-weight="700" fill="#00ff66" opacity="0.38">
-    <g>
-      <text x="14" y="0">1<tspan x="14" dy="18">0</tspan><tspan x="14" dy="18">A</tspan><tspan x="14" dy="18">F</tspan><tspan x="14" dy="18">0</tspan><tspan x="14" dy="18">1</tspan><tspan x="14" dy="18">7</tspan><tspan x="14" dy="18" fill="#c8ffdd">X</tspan></text>
-      <animateTransform attributeName="transform" type="translate" from="0,-160" to="0,1440" dur="9s" repeatCount="indefinite"/>
+  <!-- ═══ ماتریکس رین چندلایه و حرفه‌ای (پارالاکس سبک و بدون لگ) ═══ -->
+  <g font-family="ui-monospace,Consolas,monospace" font-weight="700">
+    <!-- لایه دور (عمق کم‌نور و آهسته) -->
+    <g font-size="11" fill="#00ff66" opacity="0.18">
+      <g><rect x="26" y="-120" width="1.5" height="135" fill="url(#matrixTrail)"/><text x="22" y="0">0<tspan x="22" dy="14">F</tspan><tspan x="22" dy="14">1</tspan><tspan x="22" dy="14">A</tspan><tspan x="22" dy="14">9</tspan><tspan x="22" dy="14">0</tspan><tspan x="22" dy="14">C</tspan><tspan x="22" dy="14" fill="#d9ffe8">1</tspan></text><animateTransform attributeName="transform" type="translate" from="0,-220" to="0,1740" dur="15s" repeatCount="indefinite"/></g>
+      <g><rect x="122" y="-120" width="1.5" height="135" fill="url(#matrixTrail)"/><text x="118" y="0">1<tspan x="118" dy="14">E</tspan><tspan x="118" dy="14">0</tspan><tspan x="118" dy="14">7</tspan><tspan x="118" dy="14">B</tspan><tspan x="118" dy="14">0</tspan><tspan x="118" dy="14" fill="#d9ffe8">F</tspan></text><animateTransform attributeName="transform" type="translate" from="0,-540" to="0,1740" dur="16.5s" repeatCount="indefinite"/></g>
+      <g><rect x="242" y="-120" width="1.5" height="135" fill="url(#matrixTrail)"/><text x="238" y="0">A<tspan x="238" dy="14">0</tspan><tspan x="238" dy="14">1</tspan><tspan x="238" dy="14">D</tspan><tspan x="238" dy="14">3</tspan><tspan x="238" dy="14">1</tspan><tspan x="238" dy="14" fill="#d9ffe8">9</tspan></text><animateTransform attributeName="transform" type="translate" from="0,-320" to="0,1740" dur="14.2s" repeatCount="indefinite"/></g>
+      <g><rect x="448" y="-120" width="1.5" height="135" fill="url(#matrixTrail)"/><text x="444" y="0">0<tspan x="444" dy="14">1</tspan><tspan x="444" dy="14">C</tspan><tspan x="444" dy="14">0</tspan><tspan x="444" dy="14">F</tspan><tspan x="444" dy="14">7</tspan><tspan x="444" dy="14" fill="#d9ffe8">E</tspan></text><animateTransform attributeName="transform" type="translate" from="0,-680" to="0,1740" dur="15.8s" repeatCount="indefinite"/></g>
+      <g><rect x="692" y="-120" width="1.5" height="135" fill="url(#matrixTrail)"/><text x="688" y="0">9<tspan x="688" dy="14">A</tspan><tspan x="688" dy="14">0</tspan><tspan x="688" dy="14">1</tspan><tspan x="688" dy="14">E</tspan><tspan x="688" dy="14">4</tspan><tspan x="688" dy="14" fill="#d9ffe8">0</tspan></text><animateTransform attributeName="transform" type="translate" from="0,-410" to="0,1740" dur="14.6s" repeatCount="indefinite"/></g>
+      <g><rect x="818" y="-120" width="1.5" height="135" fill="url(#matrixTrail)"/><text x="814" y="0">1<tspan x="814" dy="14">0</tspan><tspan x="814" dy="14">B</tspan><tspan x="814" dy="14">8</tspan><tspan x="814" dy="14">1</tspan><tspan x="814" dy="14">C</tspan><tspan x="814" dy="14" fill="#d9ffe8">7</tspan></text><animateTransform attributeName="transform" type="translate" from="0,-190" to="0,1740" dur="16s" repeatCount="indefinite"/></g>
     </g>
-    <g>
-      <text x="72" y="0">0<tspan x="72" dy="18">1</tspan><tspan x="72" dy="18">E</tspan><tspan x="72" dy="18">0</tspan><tspan x="72" dy="18">C</tspan><tspan x="72" dy="18">3</tspan><tspan x="72" dy="18" fill="#c8ffdd">1</tspan></text>
-      <animateTransform attributeName="transform" type="translate" from="0,-420" to="0,1440" dur="11.5s" repeatCount="indefinite"/>
+
+    <!-- لایه میانی -->
+    <g font-size="13" fill="#00ff66" opacity="0.32">
+      <g><rect x="68" y="-135" width="2" height="150" fill="url(#matrixTrail)"/><text x="63" y="0">1<tspan x="63" dy="16">0</tspan><tspan x="63" dy="16">E</tspan><tspan x="63" dy="16">9</tspan><tspan x="63" dy="16">0</tspan><tspan x="63" dy="16">A</tspan><tspan x="63" dy="16">1</tspan><tspan x="63" dy="16" fill="#e8fff0">F</tspan></text><animateTransform attributeName="transform" type="translate" from="0,-420" to="0,1740" dur="11.4s" repeatCount="indefinite"/></g>
+      <g><rect x="182" y="-135" width="2" height="150" fill="url(#matrixTrail)"/><text x="177" y="0">0<tspan x="177" dy="16">F</tspan><tspan x="177" dy="16">1</tspan><tspan x="177" dy="16">C</tspan><tspan x="177" dy="16">0</tspan><tspan x="177" dy="16">5</tspan><tspan x="177" dy="16" fill="#e8fff0">D</tspan></text><animateTransform attributeName="transform" type="translate" from="0,-160" to="0,1740" dur="12.6s" repeatCount="indefinite"/></g>
+      <g><rect x="336" y="-135" width="2" height="150" fill="url(#matrixTrail)"/><text x="331" y="0">7<tspan x="331" dy="16">1</tspan><tspan x="331" dy="16">0</tspan><tspan x="331" dy="16">B</tspan><tspan x="331" dy="16">1</tspan><tspan x="331" dy="16">E</tspan><tspan x="331" dy="16" fill="#e8fff0">0</tspan></text><animateTransform attributeName="transform" type="translate" from="0,-600" to="0,1740" dur="10.9s" repeatCount="indefinite"/></g>
+      <g><rect x="536" y="-135" width="2" height="150" fill="url(#matrixTrail)"/><text x="531" y="0">0<tspan x="531" dy="16">1</tspan><tspan x="531" dy="16">D</tspan><tspan x="531" dy="16">0</tspan><tspan x="531" dy="16">F</tspan><tspan x="531" dy="16">9</tspan><tspan x="531" dy="16" fill="#e8fff0">A</tspan></text><animateTransform attributeName="transform" type="translate" from="0,-290" to="0,1740" dur="12.1s" repeatCount="indefinite"/></g>
+      <g><rect x="748" y="-135" width="2" height="150" fill="url(#matrixTrail)"/><text x="743" y="0">1<tspan x="743" dy="16">C</tspan><tspan x="743" dy="16">0</tspan><tspan x="743" dy="16">A</tspan><tspan x="743" dy="16">1</tspan><tspan x="743" dy="16">3</tspan><tspan x="743" dy="16" fill="#e8fff0">E</tspan></text><animateTransform attributeName="transform" type="translate" from="0,-510" to="0,1740" dur="11.2s" repeatCount="indefinite"/></g>
     </g>
-    <g>
-      <text x="165" y="0">9<tspan x="165" dy="18">0</tspan><tspan x="165" dy="18">F</tspan><tspan x="165" dy="18">1</tspan><tspan x="165" dy="18">0</tspan><tspan x="165" dy="18">1</tspan><tspan x="165" dy="18">E</tspan><tspan x="165" dy="18" fill="#c8ffdd">0</tspan></text>
-      <animateTransform attributeName="transform" type="translate" from="0,-240" to="0,1440" dur="10.2s" repeatCount="indefinite"/>
-    </g>
-    <g>
-      <text x="275" y="0">1<tspan x="275" dy="18">0</tspan><tspan x="275" dy="18">D</tspan><tspan x="275" dy="18">7</tspan><tspan x="275" dy="18">1</tspan><tspan x="275" dy="18">0</tspan><tspan x="275" dy="18" fill="#c8ffdd">A</tspan></text>
-      <animateTransform attributeName="transform" type="translate" from="0,-100" to="0,1440" dur="12.5s" repeatCount="indefinite"/>
-    </g>
-    <g>
-      <text x="390" y="0">0<tspan x="390" dy="18">1</tspan><tspan x="390" dy="18">B</tspan><tspan x="390" dy="18">0</tspan><tspan x="390" dy="18">5</tspan><tspan x="390" dy="18">1</tspan><tspan x="390" dy="18">0</tspan><tspan x="390" dy="18" fill="#c8ffdd">F</tspan></text>
-      <animateTransform attributeName="transform" type="translate" from="0,-360" to="0,1440" dur="10.8s" repeatCount="indefinite"/>
-    </g>
-    <g>
-      <text x="510" y="0">1<tspan x="510" dy="18">1</tspan><tspan x="510" dy="18">0</tspan><tspan x="510" dy="18">E</tspan><tspan x="510" dy="18">1</tspan><tspan x="510" dy="18">0</tspan><tspan x="510" dy="18" fill="#c8ffdd">9</tspan></text>
-      <animateTransform attributeName="transform" type="translate" from="0,-520" to="0,1440" dur="13s" repeatCount="indefinite"/>
-    </g>
-    <g>
-      <text x="640" y="0">0<tspan x="640" dy="18">A</tspan><tspan x="640" dy="18">1</tspan><tspan x="640" dy="18">0</tspan><tspan x="640" dy="18">F</tspan><tspan x="640" dy="18">7</tspan><tspan x="640" dy="18" fill="#c8ffdd">1</tspan></text>
-      <animateTransform attributeName="transform" type="translate" from="0,-200" to="0,1440" dur="11s" repeatCount="indefinite"/>
-    </g>
-    <g>
-      <text x="760" y="0">1<tspan x="760" dy="18">0</tspan><tspan x="760" dy="18">C</tspan><tspan x="760" dy="18">1</tspan><tspan x="760" dy="18">0</tspan><tspan x="760" dy="18">D</tspan><tspan x="760" dy="18" fill="#c8ffdd">3</tspan></text>
-      <animateTransform attributeName="transform" type="translate" from="0,-300" to="0,1440" dur="9.8s" repeatCount="indefinite"/>
-    </g>
-    <g>
-      <text x="876" y="0">1<tspan x="876" dy="18">1</tspan><tspan x="876" dy="18">0</tspan><tspan x="876" dy="18">E</tspan><tspan x="876" dy="18">1</tspan><tspan x="876" dy="18">0</tspan><tspan x="876" dy="18">9</tspan><tspan x="876" dy="18" fill="#c8ffdd">1</tspan></text>
-      <animateTransform attributeName="transform" type="translate" from="0,-180" to="0,1440" dur="8.8s" repeatCount="indefinite"/>
+
+    <!-- لایه جلو (تیز، پرکنتراست و سریع‌تر) -->
+    <g font-size="14" fill="#00ff66" opacity="0.48">
+      <g><rect x="14" y="-140" width="2.2" height="160" fill="url(#matrixTrail)"/><text x="9" y="0">1<tspan x="9" dy="17">A</tspan><tspan x="9" dy="17">0</tspan><tspan x="9" dy="17">F</tspan><tspan x="9" dy="17">1</tspan><tspan x="9" dy="17">7</tspan><tspan x="9" dy="17" fill="#f0fff5">X</tspan></text><animateTransform attributeName="transform" type="translate" from="0,-180" to="0,1740" dur="8.6s" repeatCount="indefinite"/></g>
+      <g><rect x="290" y="-140" width="2.2" height="160" fill="url(#matrixTrail)"/><text x="285" y="0">0<tspan x="285" dy="17">1</tspan><tspan x="285" dy="17">E</tspan><tspan x="285" dy="17">0</tspan><tspan x="285" dy="17">9</tspan><tspan x="285" dy="17">C</tspan><tspan x="285" dy="17" fill="#f0fff5">1</tspan></text><animateTransform attributeName="transform" type="translate" from="0,-460" to="0,1740" dur="9.4s" repeatCount="indefinite"/></g>
+      <g><rect x="615" y="-140" width="2.2" height="160" fill="url(#matrixTrail)"/><text x="610" y="0">1<tspan x="610" dy="17">0</tspan><tspan x="610" dy="17">C</tspan><tspan x="610" dy="17">1</tspan><tspan x="610" dy="17">F</tspan><tspan x="610" dy="17">0</tspan><tspan x="610" dy="17" fill="#f0fff5">9</tspan></text><animateTransform attributeName="transform" type="translate" from="0,-310" to="0,1740" dur="9.0s" repeatCount="indefinite"/></g>
+      <g><rect x="880" y="-140" width="2.2" height="160" fill="url(#matrixTrail)"/><text x="875" y="0">0<tspan x="875" dy="17">F</tspan><tspan x="875" dy="17">1</tspan><tspan x="875" dy="17">E</tspan><tspan x="875" dy="17">0</tspan><tspan x="875" dy="17">D</tspan><tspan x="875" dy="17" fill="#f0fff5">1</tspan></text><animateTransform attributeName="transform" type="translate" from="0,-240" to="0,1740" dur="8.4s" repeatCount="indefinite"/></g>
     </g>
   </g>
 
   <!-- اسکنر پرتو لیزری رادار HUD -->
   <line x1="30" y1="0" x2="870" y2="0" stroke="#00ff66" stroke-width="1.8" opacity="0.35">
-    <animate attributeName="y1" values="180;1340;180" dur="9s" repeatCount="indefinite"/>
-    <animate attributeName="y2" values="180;1340;180" dur="9s" repeatCount="indefinite"/>
-    <animate attributeName="opacity" values="0.1;0.45;0.1" dur="9s" repeatCount="indefinite"/>
+    <animate attributeName="y1" values="180;1620;180" dur="11s" repeatCount="indefinite"/>
+    <animate attributeName="y2" values="180;1620;180" dur="11s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="0.1;0.45;0.1" dur="11s" repeatCount="indefinite"/>
   </line>
 
   <!-- ═══ هدر با امواج سایبرنتیک روان ═══ -->
@@ -91,19 +96,19 @@
     <path d="M0,115 Q225,75 450,115 T900,115 T1350,115 T1800,115 L1800,0 L0,0 Z" fill="#00ff66" opacity="0.2">
       <animateTransform attributeName="transform" type="translate" from="0,0" to="-900,0" dur="8s" repeatCount="indefinite"/>
     </path>
-    <text x="450" y="78" text-anchor="middle" font-family="'Segoe UI',Consolas,monospace" font-size="48" font-weight="900" fill="#ffffff" letter-spacing="4">HIVA FOUROTAN</text>
-    <text x="450" y="110" text-anchor="middle" font-family="ui-monospace,Consolas,monospace" font-size="12" font-weight="700" fill="#00ff66" letter-spacing="6">CYBORG COGNITIVE UNIT // CORE REVISION 3.2</text>
+    <text x="450" y="76" text-anchor="middle" font-family="'Segoe UI',Consolas,monospace" font-size="48" font-weight="900" fill="#ffffff" letter-spacing="4">THIS IS HIVA</text>
+    <text x="450" y="109" text-anchor="middle" font-family="ui-monospace,Consolas,monospace" font-size="13" font-weight="700" fill="#00ff66" letter-spacing="4">FULL-STACK ENGINEER &amp; MICROSOFT ADMIN</text>
   </g>
 
   <!-- ═══ شاسی سایبورگی اصلی (مرتب و متوازن) ═══ -->
-  <polygon points="65,180 835,180 870,215 870,1325 835,1360 65,1360 30,1325 30,215" fill="#060e07" fill-opacity="0.88" stroke="#00ff66" stroke-width="1.6"/>
+  <polygon points="65,180 835,180 870,215 870,1605 835,1640 65,1640 30,1605 30,215" fill="#060e07" fill-opacity="0.88" stroke="#00ff66" stroke-width="1.6"/>
 
   <!-- براکت‌های گوشه‌ای تمیز و هم‌راستا -->
   <g stroke="#00ff66" stroke-width="2.2" fill="none">
     <path d="M30,235 L30,215 L65,180 L90,180"/>
     <path d="M810,180 L835,180 L870,215 L870,235"/>
-    <path d="M30,1305 L30,1325 L65,1360 L90,1360"/>
-    <path d="M810,1360 L835,1360 L870,1325 L870,1305"/>
+    <path d="M30,1585 L30,1605 L65,1640 L90,1640"/>
+    <path d="M810,1640 L835,1640 L870,1605 L870,1585"/>
   </g>
 
   <text x="65" y="200" font-family="ui-monospace,Consolas,monospace" font-size="9" fill="#00ff66" opacity="0.8">SYSTEM: STABLE // SYNAPSE_LOAD: 18.4%</text>
@@ -257,7 +262,10 @@
   <text x="632" y="304" font-family="'Segoe UI',Consolas,monospace" font-size="13" fill="#ffffff">Tehran, IR [35.6892° N]</text>
 
   <text x="615" y="340" font-family="ui-monospace,Consolas,monospace" font-size="10" font-weight="700" fill="#5af78e">ORGANIZATION_CREDENTIAL</text>
-  <circle cx="621" cy="355" r="4" fill="#0b3d91" stroke="#58a6ff" stroke-width="1"/>
+  <g transform="translate(621, 355)">
+    <circle cx="0" cy="0" r="4.5" fill="none" stroke="#58a6ff" stroke-width="1.2"/>
+    <ellipse cx="0" cy="0" rx="6.5" ry="2.2" fill="none" stroke="#58a6ff" stroke-width="1" transform="rotate(-28)"/>
+  </g>
   <text x="632" y="359" font-family="'Segoe UI',Consolas,monospace" font-size="13" font-weight="700" fill="#58a6ff">Open Science 101 (NASA TOPS)</text>
 
   <text x="615" y="395" font-family="ui-monospace,Consolas,monospace" font-size="10" font-weight="700" fill="#5af78e">CORE_SPECIALIZATION</text>
@@ -273,85 +281,153 @@
   <text x="615" y="560" font-family="ui-monospace,Consolas,monospace" font-size="10" font-weight="700" fill="#5af78e">PRIMARY_PIPELINES</text>
   <text x="615" y="578" font-family="'Segoe UI',Consolas,monospace" font-size="13" fill="#ffffff">Python · C++ · Rust · Shell</text>
 
-  <!-- ═══ پروژه‌های شاخص سایبورگی (آیکون وکتوری بدون ایموجی) ═══ -->
+  <!-- ═══ پروژه‌های شاخص سایبورگی (۳ کارت متوازن - Open Science 101 در بخش سازمان) ═══ -->
   <line x1="65" y1="710" x2="840" y2="710" stroke="#00ff66" stroke-width="1" stroke-dasharray="6 3" opacity="0.6"/>
   <text x="450" y="745" text-anchor="middle" font-family="ui-monospace,Consolas,monospace" font-size="15" font-weight="700" fill="#00ff66" letter-spacing="3">&lt; SYSTEM ARSENAL // ACTIVE PROJECTS &gt;</text>
 
-  <polygon points="105,765 315,765 315,800 305,810 95,810 95,775" fill="#09140c" stroke="#00ff66" stroke-width="1.2"/>
-  <circle cx="132" cy="787" r="7" fill="none" stroke="#00ff66" stroke-width="1.5"/>
-  <circle cx="132" cy="787" r="2.2" fill="#00ff66"/>
-  <text x="215" y="793" text-anchor="middle" font-family="ui-monospace,Consolas,monospace" font-size="13" font-weight="700" fill="#ffffff">Ubuntu 26.04</text>
+  <!-- Card 1: Ubuntu 26.04 (Linux/Node Icon) -->
+  <polygon points="75,765 305,765 305,800 295,810 65,810 65,775" fill="#09140c" stroke="#00ff66" stroke-width="1.2"/>
+  <g transform="translate(105, 787)" fill="none" stroke="#00ff66" stroke-width="1.4" stroke-linecap="round">
+    <circle cx="0" cy="0" r="6.8"/>
+    <circle cx="0" cy="-6.8" r="1.5" fill="#00ff66"/>
+    <circle cx="5.9" cy="3.4" r="1.5" fill="#00ff66"/>
+    <circle cx="-5.9" cy="3.4" r="1.5" fill="#00ff66"/>
+  </g>
+  <text x="195" y="793" text-anchor="middle" font-family="ui-monospace,Consolas,monospace" font-size="13.5" font-weight="700" fill="#ffffff">Ubuntu 26.04</text>
 
-  <polygon points="355,765 565,765 565,800 555,810 345,810 345,775" fill="#09140c" stroke="#00ff66" stroke-width="1.2"/>
-  <rect x="376" y="781" width="14" height="12" rx="2" fill="none" stroke="#00ff66" stroke-width="1.4"/>
-  <line x1="383" y1="784" x2="383" y2="790" stroke="#00ff66" stroke-width="1.4"/>
-  <line x1="380" y1="787" x2="386" y2="787" stroke="#00ff66" stroke-width="1.4"/>
-  <text x="465" y="793" text-anchor="middle" font-family="ui-monospace,Consolas,monospace" font-size="13" font-weight="700" fill="#ffffff">Pixel Engines</text>
+  <!-- Card 2: Pixel Engines (2x2 Pixel Grid Icon) -->
+  <polygon points="342,765 572,765 572,800 562,810 332,810 332,775" fill="#09140c" stroke="#00ff66" stroke-width="1.2"/>
+  <g transform="translate(362, 780)">
+    <rect x="0" y="0" width="6.5" height="6.5" rx="1" fill="#00ff66"/>
+    <rect x="8.5" y="0" width="6.5" height="6.5" rx="1" fill="#5af78e" opacity="0.6"/>
+    <rect x="0" y="8.5" width="6.5" height="6.5" rx="1" fill="#5af78e" opacity="0.6"/>
+    <rect x="8.5" y="8.5" width="6.5" height="6.5" rx="1" fill="#00ff66"/>
+  </g>
+  <text x="462" y="793" text-anchor="middle" font-family="ui-monospace,Consolas,monospace" font-size="13.5" font-weight="700" fill="#ffffff">Pixel Engines</text>
 
-  <polygon points="605,765 815,765 815,800 805,810 595,810 595,775" fill="#09140c" stroke="#388bfd" stroke-width="1.2"/>
-  <circle cx="630" cy="787" r="7" fill="#0b3d91" stroke="#58a6ff" stroke-width="1"/>
-  <path d="M624,789 Q630,781 636,788" fill="none" stroke="#fc3d21" stroke-width="1.4"/>
-  <text x="716" y="793" text-anchor="middle" font-family="ui-monospace,Consolas,monospace" font-size="13" font-weight="700" fill="#58a6ff">Open Science 101</text>
+  <!-- Card 3: Microsoft Admin (Official 4-square Microsoft Logo) -->
+  <polygon points="610,765 840,765 840,800 830,810 600,810 600,775" fill="#09140c" stroke="#00a4ef" stroke-width="1.2"/>
+  <g transform="translate(625, 780)">
+    <rect x="0" y="0" width="6.8" height="6.8" fill="#f25022"/>
+    <rect x="8" y="0" width="6.8" height="6.8" fill="#7fba00"/>
+    <rect x="0" y="8" width="6.8" height="6.8" fill="#00a4ef"/>
+    <rect x="8" y="8" width="6.8" height="6.8" fill="#ffb900"/>
+  </g>
+  <text x="735" y="793" text-anchor="middle" font-family="ui-monospace,Consolas,monospace" font-size="13.5" font-weight="700" fill="#ffffff">Microsoft Admin</text>
 
-  <!-- ═══ بج‌های هویتی (آیکون وکتوری تمیز) ═══ -->
+  <!-- ═══ بج‌های هویتی (آیکون‌های وکتوری مرتبط و تمیز) ═══ -->
   <line x1="65" y1="840" x2="840" y2="840" stroke="#00ff66" stroke-width="1" stroke-dasharray="6 3" opacity="0.6"/>
   <text x="450" y="875" text-anchor="middle" font-family="ui-monospace,Consolas,monospace" font-size="15" font-weight="700" fill="#00ff66" letter-spacing="3">&lt; SYSTEM ATTRIBUTES &gt;</text>
 
+  <!-- Badge 1: Violinist (Musical Eighth Note Icon) -->
   <polygon points="68,895 205,895 205,923 197,931 60,931 60,903" fill="#09140c" stroke="#00ff66" stroke-width="1"/>
-  <path d="M74,918 L74,908 L80,906 L80,916" fill="none" stroke="#00ff66" stroke-width="1.3"/>
-  <text x="140" y="918" text-anchor="middle" font-family="'Segoe UI',Consolas,monospace" font-size="11.5" font-weight="600" fill="#ffffff">Violin Virtuoso</text>
+  <g transform="translate(86, 913)" fill="none" stroke="#00ff66" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M-2,4 L-2,-6 L5,-8 L5,2"/>
+    <circle cx="-4" cy="4" r="2" fill="#00ff66"/>
+    <circle cx="3" cy="2" r="2" fill="#00ff66"/>
+  </g>
+  <text x="142" y="918" text-anchor="middle" font-family="'Segoe UI',Consolas,monospace" font-size="11.5" font-weight="600" fill="#ffffff">Violinist</text>
 
+  <!-- Badge 2: Open Science (Globe / Meridian Icon) -->
   <polygon points="223,895 360,895 360,923 352,931 215,931 215,903" fill="#09140c" stroke="#00ff66" stroke-width="1"/>
-  <circle cx="232" cy="913" r="4.5" fill="none" stroke="#00ff66" stroke-width="1.3"/>
-  <text x="295" y="918" text-anchor="middle" font-family="'Segoe UI',Consolas,monospace" font-size="11.5" font-weight="600" fill="#ffffff">Open Science</text>
+  <g transform="translate(234, 913)" fill="none" stroke="#00ff66" stroke-width="1.2">
+    <circle cx="0" cy="0" r="6"/>
+    <ellipse cx="0" cy="0" rx="2.8" ry="6"/>
+    <line x1="-6" y1="0" x2="6" y2="0"/>
+  </g>
+  <text x="298" y="918" text-anchor="middle" font-family="'Segoe UI',Consolas,monospace" font-size="11.5" font-weight="600" fill="#ffffff">Open Science</text>
 
+  <!-- Badge 3: System Builder (CPU / Microchip Icon) -->
   <polygon points="378,895 520,895 520,923 512,931 370,931 370,903" fill="#09140c" stroke="#00ff66" stroke-width="1"/>
-  <polygon points="384,917 389,907 394,917" fill="none" stroke="#00ff66" stroke-width="1.3"/>
-  <text x="453" y="918" text-anchor="middle" font-family="'Segoe UI',Consolas,monospace" font-size="11.5" font-weight="600" fill="#ffffff">System Builder</text>
+  <g transform="translate(389, 913)" fill="none" stroke="#00ff66" stroke-width="1.2" stroke-linecap="round">
+    <rect x="-4" y="-4" width="8" height="8" rx="1"/>
+    <line x1="-2" y1="-6.5" x2="-2" y2="-4"/><line x1="2" y1="-6.5" x2="2" y2="-4"/>
+    <line x1="-2" y1="4" x2="-2" y2="6.5"/><line x1="2" y1="4" x2="2" y2="6.5"/>
+    <line x1="-6.5" y1="-2" x2="-4" y2="-2"/><line x1="-6.5" y1="2" x2="-4" y2="2"/>
+    <line x1="4" y1="-2" x2="6.5" y2="-2"/><line x1="4" y1="2" x2="6.5" y2="2"/>
+  </g>
+  <text x="456" y="918" text-anchor="middle" font-family="'Segoe UI',Consolas,monospace" font-size="11.5" font-weight="600" fill="#ffffff">System Builder</text>
 
+  <!-- Badge 4: Midnight Fuel (Coffee Cup Icon) -->
   <polygon points="538,895 675,895 675,923 667,931 530,931 530,903" fill="#09140c" stroke="#00ff66" stroke-width="1"/>
-  <rect x="544" y="908" width="9" height="9" rx="1" fill="none" stroke="#00ff66" stroke-width="1.3"/>
-  <text x="610" y="918" text-anchor="middle" font-family="'Segoe UI',Consolas,monospace" font-size="11.5" font-weight="600" fill="#ffffff">Midnight Fuel</text>
+  <g transform="translate(548, 913)" fill="none" stroke="#00ff66" stroke-width="1.2" stroke-linecap="round">
+    <path d="M-4,-2 H4 V3 A3,3 0 0 1 1,6 H-1 A3,3 0 0 1 -4,3 Z"/>
+    <path d="M4,-1 H6 A1.5,1.5 0 0 1 6,2 H4"/>
+    <line x1="-1.5" y1="-5.5" x2="-1.5" y2="-3.8"/>
+    <line x1="1.5" y1="-5.5" x2="1.5" y2="-3.8"/>
+  </g>
+  <text x="614" y="918" text-anchor="middle" font-family="'Segoe UI',Consolas,monospace" font-size="11.5" font-weight="600" fill="#ffffff">Midnight Fuel</text>
 
+  <!-- Badge 5: NASA Tops 101 (Rocket Icon) -->
   <polygon points="693,895 840,895 840,923 832,931 685,931 685,903" fill="#09140c" stroke="#388bfd" stroke-width="1"/>
-  <circle cx="705" cy="913" r="6" fill="#0b3d91" stroke="#58a6ff" stroke-width="1"/>
-  <path d="M700,914 Q705,908 710,914" fill="none" stroke="#fc3d21" stroke-width="1.2"/>
-  <text x="772" y="918" text-anchor="middle" font-family="'Segoe UI',Consolas,monospace" font-size="11.5" font-weight="600" fill="#58a6ff">NASA Tops 101</text>
+  <g transform="translate(705, 913)" fill="none" stroke="#58a6ff" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M0,-6 C3,-3 3.5,1 2,4 H-2 C-3.5,1 -3,-3 0,-6 Z"/>
+    <circle cx="0" cy="-1.5" r="1.1" fill="#58a6ff"/>
+    <path d="M-2,2.5 L-4.5,5 L-2,4.5 M2,2.5 L4.5,5 L2,4.5"/>
+  </g>
+  <text x="774" y="918" text-anchor="middle" font-family="'Segoe UI',Consolas,monospace" font-size="11.5" font-weight="600" fill="#58a6ff">NASA Tops 101</text>
 
-  <!-- ═══════════ بخش سازمان: Open Science 101 با بج وکتوری NASA ═══════════ -->
+  <!-- ═══════════ بخش سازمان: Open Science 101 با بج وکتوری دقیق NASA Meatball ═══════════ -->
   <line x1="65" y1="960" x2="840" y2="960" stroke="#00ff66" stroke-width="1" stroke-dasharray="6 3" opacity="0.6"/>
-  <text x="450" y="995" text-anchor="middle" font-family="ui-monospace,Consolas,monospace" font-size="15" font-weight="700" fill="#00ff66" letter-spacing="3">&lt; AFFILIATION &amp; SCIENTIFIC INITIATIVES &gt;</text>
+  <text x="450" y="995" text-anchor="middle" font-family="ui-monospace,Consolas,monospace" font-size="15" font-weight="700" fill="#00ff66" letter-spacing="3">&lt; ORGANIZATION // SCIENTIFIC INITIATIVES &gt;</text>
 
   <g transform="translate(65, 1015)">
-    <polygon points="12,0 770,0 770,80 758,92 0,92 0,12" fill="#09140c" stroke="#388bfd" stroke-width="1.4"/>
-    <!-- بج وکتوری NASA Meatball -->
-    <g transform="translate(50, 46)">
-      <circle cx="0" cy="0" r="24" fill="#0b3d91" stroke="#58a6ff" stroke-width="1.4"/>
-      <ellipse cx="0" cy="0" rx="18" ry="6" fill="none" stroke="#ffffff" stroke-width="0.9" transform="rotate(-22)" opacity="0.85"/>
-      <path d="M-16,10 L-2,-11 L15,12" fill="none" stroke="#fc3d21" stroke-width="2.6" stroke-linecap="round"/>
-      <circle cx="-12" cy="-10" r="1" fill="#ffffff"/>
-      <circle cx="11" cy="-12" r="1" fill="#ffffff"/>
-      <circle cx="14" cy="-3" r="0.8" fill="#ffffff"/>
-      <circle cx="-6" cy="14" r="0.9" fill="#ffffff"/>
-      <text x="0" y="4" text-anchor="middle" font-family="'Segoe UI',Arial,sans-serif" font-size="10.5" font-weight="900" fill="#ffffff" letter-spacing="0.8">NASA</text>
+    <polygon points="12,0 770,0 770,84 758,96 0,96 0,12" fill="#09140c" stroke="#388bfd" stroke-width="1.5"/>
+    <!-- بج وکتوری حرفه‌ای NASA Meatball -->
+    <g transform="translate(52, 48)">
+      <!-- حلقه بیرونی و کره سه‌بعدی آبی -->
+      <circle cx="0" cy="0" r="30" fill="none" stroke="#58a6ff" stroke-width="0.9" opacity="0.5"/>
+      <circle cx="0" cy="0" r="27" fill="url(#nasaSphere)" stroke="#ffffff" stroke-width="0.9" stroke-opacity="0.35"/>
+      <!-- ستارگان داخل کره -->
+      <circle cx="-17" cy="-9" r="1.1" fill="#ffffff"/>
+      <circle cx="-11" cy="-16" r="0.8" fill="#ffffff" opacity="0.9"/>
+      <circle cx="-4" cy="-19" r="1.2" fill="#ffffff"/>
+      <circle cx="10" cy="-17" r="0.9" fill="#ffffff"/>
+      <circle cx="18" cy="-10" r="1.1" fill="#ffffff" opacity="0.85"/>
+      <circle cx="16" cy="9" r="0.8" fill="#ffffff"/>
+      <circle cx="8" cy="18" r="1.1" fill="#ffffff"/>
+      <circle cx="-9" cy="17" r="0.9" fill="#ffffff" opacity="0.85"/>
+      <circle cx="-18" cy="8" r="1" fill="#ffffff"/>
+      <!-- مدار سفید بیضوی و ماهواره -->
+      <ellipse cx="0" cy="1" rx="25" ry="7.2" fill="none" stroke="#ffffff" stroke-width="1.35" transform="rotate(-24)" opacity="0.95"/>
+      <circle cx="21" cy="-8" r="1.8" fill="#ffffff"/>
+      <!-- شورون قرمز کلاسیک ناسا -->
+      <path d="M-21,13 L-3,-16 L-1,-16 L-13,8 L18,16 L16,18 L-15,9 L-19,14 Z" fill="#fc3d21"/>
+      <path d="M-3,-16 L14,15 L10,16 L-3,-12 Z" fill="#d92b13"/>
+      <!-- تایپوگرافی سفید مرکزی NASA -->
+      <text x="0" y="5" text-anchor="middle" font-family="'Times New Roman',Georgia,serif" font-size="13.5" font-weight="900" fill="#ffffff" letter-spacing="1.2">NASA</text>
     </g>
 
-    <text x="95" y="34" font-family="'Segoe UI',Consolas,monospace" font-size="16" font-weight="800" fill="#58a6ff">Open Science 101 (NASA TOPS)</text>
-    <text x="95" y="55" font-family="'Segoe UI',Consolas,monospace" font-size="12" fill="#c9d1d9">Advancing universal scientific accessibility, reproducibility, and cosmic data exploration.</text>
-    <text x="95" y="74" font-family="ui-monospace,Consolas,monospace" font-size="10" font-weight="600" fill="#00ff66">COMMUNITY RESEARCHER // CORE CERTIFIED // ETHOS: TRANSPARENT SCIENCE</text>
+    <text x="102" y="34" font-family="'Segoe UI',Consolas,monospace" font-size="16" font-weight="800" fill="#58a6ff">Open Science 101 (NASA TOPS) — Organization</text>
+    <text x="102" y="56" font-family="'Segoe UI',Consolas,monospace" font-size="12" fill="#c9d1d9">Advancing universal scientific accessibility, reproducibility, and cosmic data exploration.</text>
+    <text x="102" y="76" font-family="ui-monospace,Consolas,monospace" font-size="10" font-weight="600" fill="#00ff66">MY ORGANIZATION // CORE CERTIFIED // ETHOS: TRANSPARENT SCIENCE</text>
+  </g>
+
+  <!-- ═══════════ زبان‌های برنامه‌نویسی (منتقل‌شده به داخل SVG) ═══════════ -->
+  <line x1="65" y1="1142" x2="840" y2="1142" stroke="#00ff66" stroke-width="1" stroke-dasharray="6 3" opacity="0.6"/>
+  <text x="450" y="1175" text-anchor="middle" font-family="ui-monospace,Consolas,monospace" font-size="15" font-weight="700" fill="#00ff66" letter-spacing="3">&lt; CORE LANGUAGES &amp; STACK &gt;</text>
+
+  <g font-family="ui-monospace,Consolas,monospace" font-size="12" font-weight="700" fill="#e6edf3">
+<img src="https://skillicons.dev/icons?i=nodejs,express,git,github,vscode,docker,linux,mongodb&theme=dark&perline=8" />
+    <img src="https://skillicons.dev/icons?i=js,ts,python,html,css,tailwind,react,nextjs&theme=dark&perline=8" />
+  </g>
+
+  <!-- ═══════════ اسنیک مشارکت گیت‌هاب (Pure-SVG سبک و متحرک) ═══════════ -->
+  <line x1="65" y1="1290" x2="840" y2="1290" stroke="#00ff66" stroke-width="1" stroke-dasharray="6 3" opacity="0.6"/>
+<div align="center"> <img src="https://raw.githubusercontent.com/platane/snk/output/github-contribution-grid-snake-dark.svg" width="100%" /> </div>
   </g>
 
   <!-- ═══════════ لاگ کرنل و پیام انگیزشی نیمه‌شب تهران ═══════════ -->
-  <g transform="translate(65, 1140)">
-    <polygon points="10,0 770,0 770,165 760,175 0,175 0,10" fill="#040905" stroke="#00ff66" stroke-width="1.4"/>
+  <g transform="translate(65, 1435)">
+    <polygon points="10,0 770,0 770,155 760,165 0,165 0,10" fill="#040905" stroke="#00ff66" stroke-width="1.4"/>
     <rect x="0" y="0" width="770" height="24" fill="#0a1c0e"/>
     <text x="15" y="17" font-family="ui-monospace,Consolas,monospace" font-size="11" font-weight="700" fill="#00ff66">&gt; KERNEL_LOG // 0xTEH_NIGHT_FALL // PSYCHE_TELEMETRY</text>
 
     <!-- متن دقیق درخواستی -->
-    <text x="15" y="64" font-family="'Segoe UI',Consolas,monospace" font-size="13.5" font-weight="600" fill="#e6edf3">“Somewhere after midnight in Tehran, where the only lights left are</text>
-    <text x="15" y="90" font-family="'Segoe UI',Consolas,monospace" font-size="13.5" font-weight="600" fill="#e6edf3">the phosphor glow of terminal screens and restless minds</text>
-    <text x="15" y="116" font-family="'Segoe UI',Consolas,monospace" font-size="13.5" font-weight="600" fill="#5af78e">engineering the unknown…”</text>
-    <text x="15" y="148" font-family="ui-monospace,Consolas,monospace" font-size="11" fill="#8b949e">[DAEMON] Core load: NOMINAL | Thermal: STABLE | Ambition: LIMITLESS | Mode: AUTONOMOUS</text>
+    <text x="15" y="60" font-family="'Segoe UI',Consolas,monospace" font-size="13.5" font-weight="600" fill="#e6edf3">“Somewhere after midnight in Tehran, where the only lights left are</text>
+    <text x="15" y="85" font-family="'Segoe UI',Consolas,monospace" font-size="13.5" font-weight="600" fill="#e6edf3">the phosphor glow of terminal screens and restless minds</text>
+    <text x="15" y="110" font-family="'Segoe UI',Consolas,monospace" font-size="13.5" font-weight="600" fill="#5af78e">engineering the unknown…”</text>
+    <text x="15" y="140" font-family="ui-monospace,Consolas,monospace" font-size="11" fill="#8b949e">[DAEMON] Core load: NOMINAL | Thermal: STABLE | Ambition: LIMITLESS | Mode: AUTONOMOUS</text>
 
     <!-- چراغ ضربان‌دار وضعیت کرنل با SMIL استاندارد -->
     <circle cx="750" cy="12" r="4" fill="#00ff66">
@@ -360,5 +436,5 @@
   </g>
 
   <!-- فوتر سیستمی بنر -->
-  <text x="450" y="1346" text-anchor="middle" font-family="ui-monospace,Consolas,monospace" font-size="11" fill="#00ff66" opacity="0.8">HIVA-OS CORE ENGINE // ARCHITECTURE: x86_64 NEURAL // STATUS: PERPETUAL_EXECUTION</text>
+  <text x="450" y="1626" text-anchor="middle" font-family="ui-monospace,Consolas,monospace" font-size="11" fill="#00ff66" opacity="0.8">HIVA-OS CORE ENGINE // ARCHITECTURE: x86_64 NEURAL // STATUS: PERPETUAL_EXECUTION</text>
 </svg>
