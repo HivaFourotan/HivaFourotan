@@ -282,4 +282,80 @@
   <text x="615" y="470" font-family="ui-monospace,Consolas,monospace" font-size="10" font-weight="700" fill="#5af78e">TIMEZONE</text>
   <text x="615" y="488" font-family="'Segoe UI',Consolas,monospace" font-size="13" fill="#ffffff">Asia/Tehran (UTC+3:30)</text>
 
-  <text x="615" y="530" font-family="ui-monospace,Consolas,monospace" font-size="10" font-weight="700" fill="#5af78e">NE
+  <text x="615" y="530" font-family="ui-monospace,Consolas,monospace" font-size="10" font-weight="700" fill="#5af78e">NEURAL_STATUS</text>
+  <text x="615" y="548" font-family="'Segoe UI',Consolas,monospace" font-size="13" fill="#00ff66">Operational // High Focus ⚡</text>
+
+  <text x="615" y="590" font-family="ui-monospace,Consolas,monospace" font-size="10" font-weight="700" fill="#5af78e">PRIMARY_PIPELINES</text>
+  <text x="615" y="608" font-family="'Segoe UI',Consolas,monospace" font-size="13" fill="#ffffff">Python · C++ · Rust · Shell</text>
+
+  <!-- ═══ پروژه‌های شاخص سایبورگی ═══ -->
+  <line x1="65" y1="830" x2="840" y2="830" stroke="#00ff66" stroke-width="1" stroke-dasharray="6 3" opacity="0.6"/>
+  <text x="450" y="865" text-anchor="middle" font-family="ui-monospace,Consolas,monospace" font-size="15" font-weight="700" fill="#00ff66" letter-spacing="3">&lt; SYSTEM ARSENAL // ACTIVE PROJECTS &gt;</text>
+
+  <polygon points="70,885 240,885 240,920 230,930 60,930 60,895" fill="#09140c" stroke="#00ff66" stroke-width="1.2"/>
+  <text x="150" y="913" text-anchor="middle" font-family="ui-monospace,Consolas,monospace" font-size="13" font-weight="700" fill="#ffffff">🐧 Ubuntu 26.04</text>
+
+  <polygon points="265,885 435,885 435,920 425,930 255,930 255,895" fill="#09140c" stroke="#00ff66" stroke-width="1.2"/>
+  <text x="345" y="913" text-anchor="middle" font-family="ui-monospace,Consolas,monospace" font-size="13" font-weight="700" fill="#ffffff">🍎 Mac OS 26</text>
+
+  <polygon points="460,885 630,885 630,920 620,930 450,930 450,895" fill="#09140c" stroke="#00ff66" stroke-width="1.2"/>
+  <text x="540" y="913" text-anchor="middle" font-family="ui-monospace,Consolas,monospace" font-size="13" font-weight="700" fill="#ffffff">🎮 Pixel Engines</text>
+
+  <polygon points="655,885 840,885 840,920 830,930 645,930 645,895" fill="#09140c" stroke="#388bfd" stroke-width="1.2"/>
+  <text x="742" y="913" text-anchor="middle" font-family="ui-monospace,Consolas,monospace" font-size="13" font-weight="700" fill="#58a6ff">🪐 Open Science 101</text>
+
+  <!-- ═══ بج‌های هویتی ═══ -->
+  <line x1="65" y1="960" x2="840" y2="960" stroke="#00ff66" stroke-width="1" stroke-dasharray="6 3" opacity="0.6"/>
+  <text x="450" y="995" text-anchor="middle" font-family="ui-monospace,Consolas,monospace" font-size="15" font-weight="700" fill="#00ff66" letter-spacing="3">&lt; SYSTEM ATTRIBUTES &gt;</text>
+
+  <polygon points="68,1015 205,1015 205,1043 197,1051 60,1051 60,1023" fill="#09140c" stroke="#00ff66" stroke-width="1"/>
+  <text x="132" y="1038" text-anchor="middle" font-family="'Segoe UI',Consolas,monospace" font-size="12" font-weight="600" fill="#ffffff">🎻 Violin Virtuoso</text>
+
+  <polygon points="223,1015 360,1015 360,1043 352,1051 215,1051 215,1023" fill="#09140c" stroke="#00ff66" stroke-width="1"/>
+  <text x="287" y="1038" text-anchor="middle" font-family="'Segoe UI',Consolas,monospace" font-size="12" font-weight="600" fill="#ffffff">🔬 Open Science</text>
+
+  <polygon points="378,1015 520,1015 520,1043 512,1051 370,1051 370,1023" fill="#09140c" stroke="#00ff66" stroke-width="1"/>
+  <text x="445" y="1038" text-anchor="middle" font-family="'Segoe UI',Consolas,monospace" font-size="12" font-weight="600" fill="#ffffff">🚀 System Builder</text>
+
+  <polygon points="538,1015 675,1015 675,1043 667,1051 530,1051 530,1023" fill="#09140c" stroke="#00ff66" stroke-width="1"/>
+  <text x="602" y="1038" text-anchor="middle" font-family="'Segoe UI',Consolas,monospace" font-size="12" font-weight="600" fill="#ffffff">☕ Midnight Fuel</text>
+
+  <polygon points="693,1015 840,1015 840,1043 832,1051 685,1051 685,1023" fill="#09140c" stroke="#388bfd" stroke-width="1"/>
+  <text x="762" y="1038" text-anchor="middle" font-family="'Segoe UI',Consolas,monospace" font-size="12" font-weight="600" fill="#58a6ff">🪐 NASA Tops 101</text>
+
+  <!-- ═══════════ بخش سازمان: Open Science 101 ═══════════ -->
+  <line x1="65" y1="1080" x2="840" y2="1080" stroke="#00ff66" stroke-width="1" stroke-dasharray="6 3" opacity="0.6"/>
+  <text x="450" y="1115" text-anchor="middle" font-family="ui-monospace,Consolas,monospace" font-size="15" font-weight="700" fill="#00ff66" letter-spacing="3">&lt; AFFILIATION &amp; SCIENTIFIC INITIATIVES &gt;</text>
+
+  <g transform="translate(65, 1135)">
+    <polygon points="12,0 770,0 770,80 758,92 0,92 0,12" fill="#09140c" stroke="#388bfd" stroke-width="1.4"/>
+    <circle cx="50" cy="46" r="24" fill="#0c2340" stroke="#58a6ff" stroke-width="1.5"/>
+    <text x="50" y="52" text-anchor="middle" font-family="'Segoe UI',Consolas,monospace" font-size="20">🪐</text>
+
+    <text x="95" y="34" font-family="'Segoe UI',Consolas,monospace" font-size="16" font-weight="800" fill="#58a6ff">Open Science 101 (NASA TOPS)</text>
+    <text x="95" y="55" font-family="'Segoe UI',Consolas,monospace" font-size="12" fill="#c9d1d9">Advancing universal scientific accessibility, reproducibility, and cosmic data exploration.</text>
+    <text x="95" y="74" font-family="ui-monospace,Consolas,monospace" font-size="10" font-weight="600" fill="#00ff66">COMMUNITY RESEARCHER // CORE CERTIFIED // ETHOS: TRANSPARENT SCIENCE</text>
+  </g>
+
+  <!-- ═══════════ لاگ کرنل و پیام انگیزشی نیمه‌شب تهران (ATMOSPHERIC TEHRAN MIDNIGHT LOG) ═══════════ -->
+  <g transform="translate(65, 1260)">
+    <polygon points="10,0 770,0 770,165 760,175 0,175 0,10" fill="#040905" stroke="#00ff66" stroke-width="1.4"/>
+    <rect x="0" y="0" width="770" height="24" fill="#0a1c0e"/>
+    <text x="15" y="17" font-family="ui-monospace,Consolas,monospace" font-size="11" font-weight="700" fill="#00ff66">&gt; KERNEL_LOG // 0xTEH_NIGHT_FALL // PSYCHE_TELEMETRY</text>
+
+    <!-- متون اختصاصی و انگیزشی نیمه‌شب تهران -->
+    <text x="15" y="50" font-family="ui-monospace,Consolas,monospace" font-size="12" font-weight="600" fill="#5af78e">[02:47:19 UTC+3:30] Somewhere after midnight in Tehran...</text>
+    <text x="15" y="74" font-family="'Segoe UI',Consolas,monospace" font-size="12.5" fill="#e6edf3">Where the chaotic city falls silent, and the only lights left glowing are terminal screens,</text>
+    <text x="15" y="96" font-family="'Segoe UI',Consolas,monospace" font-size="12.5" fill="#e6edf3">whispering violin strings, and an unwavering drive to construct something timeless.</text>
+    <text x="15" y="122" font-family="ui-monospace,Consolas,monospace" font-size="11.5" font-weight="700" fill="#00ff66">&gt; "They sleep under the smog; we dream in binary, logic gates, and interstellar orbits."</text>
+    <text x="15" y="146" font-family="ui-monospace,Consolas,monospace" font-size="11" fill="#8b949e">[DAEMON] Core load: NOMINAL | Thermal: STABLE | Ambition: LIMITLESS | Mode: AUTONOMOUS</text>
+
+    <!-- چراغ ضربان‌دار وضعیت کرنل با SMIL استاندارد -->
+    <circle cx="750" cy="12" r="4" fill="#00ff66">
+      <animate attributeName="opacity" values="1;0.2;1" dur="1.4s" repeatCount="indefinite"/>
+    </circle>
+  </g>
+
+  <!-- فوتر سیستمی بنر -->
+  <text x="450" y="1465" text-anchor="middle" font-family="ui-monospace,Consolas,monospace" font-size="11" fill="#00ff66" opacity="0.8">HIVA-OS CORE ENGINE // ARCHITECTURE: x86_64 NEURAL // STATUS: PERPETUAL_EXECUTION</text>
+</svg>
