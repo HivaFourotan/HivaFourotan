@@ -1,276 +1,270 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="900" height="1380" viewBox="0 0 900 1380">
-  <rect width="900" height="1380" fill="#0a0f0a"/>
-
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="1080" viewBox="0 0 900 1080">
   <defs>
-    <linearGradient id="fade" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0"    stop-color="#0a0f0a" stop-opacity="0.10"/>
-      <stop offset="0.15" stop-color="#0a0f0a" stop-opacity="0.80"/>
-      <stop offset="0.24" stop-color="#0a0f0a" stop-opacity="0.92"/>
-      <stop offset="0.86" stop-color="#0a0f0a" stop-opacity="0.92"/>
-      <stop offset="1"    stop-color="#0a0f0a" stop-opacity="0.80"/>
+    <!-- گرادیانت‌های پایه و تم اصلی -->
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#070a08"/>
+      <stop offset="50%" stop-color="#0d140e"/>
+      <stop offset="100%" stop-color="#050806"/>
     </linearGradient>
 
-    <linearGradient id="waveG1" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%"   stop-color="#1a4d2e"/>
-      <stop offset="50%"  stop-color="#2ea043"/>
-      <stop offset="100%" stop-color="#56d364"/>
-    </linearGradient>
-    <linearGradient id="waveG2" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%"   stop-color="#0d3320"/>
-      <stop offset="50%"  stop-color="#1a4d2e"/>
-      <stop offset="100%" stop-color="#238636"/>
-    </linearGradient>
-    <linearGradient id="waveG3" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%"   stop-color="#56d364"/>
-      <stop offset="50%"  stop-color="#8dffc2"/>
-      <stop offset="100%" stop-color="#56d364"/>
+    <linearGradient id="spotifyCard" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#121814"/>
+      <stop offset="100%" stop-color="#0a100d"/>
     </linearGradient>
 
-    <clipPath id="tc1"><rect x="60" y="525" width="0" height="30">
-      <animate attributeName="width" values="0;420;420;0;0;0;0;0" keyTimes="0;0.038;0.20;0.225;0.25;0.5;0.75;1" dur="16s" repeatCount="indefinite"/>
+    <linearGradient id="neonGreen" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#2ea043"/>
+      <stop offset="100%" stop-color="#8dffc2"/>
+    </linearGradient>
+
+    <!-- کلیپ‌های افکت تایپ -->
+    <clipPath id="tc1"><rect x="60" y="365" width="0" height="30">
+      <animate attributeName="width" values="0;450;450;0;0;0;0;0" keyTimes="0;0.05;0.22;0.25;0.26;0.5;0.75;1" dur="14s" repeatCount="indefinite"/>
     </rect></clipPath>
-    <clipPath id="tc2"><rect x="60" y="525" width="0" height="30">
-      <animate attributeName="width" values="0;0;420;420;0;0;0;0" keyTimes="0;0.25;0.288;0.45;0.475;0.5;0.75;1" dur="16s" repeatCount="indefinite"/>
+    <clipPath id="tc2"><rect x="60" y="365" width="0" height="30">
+      <animate attributeName="width" values="0;0;450;450;0;0;0;0" keyTimes="0;0.25;0.30;0.47;0.50;0.51;0.75;1" dur="14s" repeatCount="indefinite"/>
     </rect></clipPath>
-    <clipPath id="tc3"><rect x="60" y="525" width="0" height="30">
-      <animate attributeName="width" values="0;0;0;420;420;0;0;0" keyTimes="0;0.25;0.5;0.538;0.70;0.725;0.75;1" dur="16s" repeatCount="indefinite"/>
+    <clipPath id="tc3"><rect x="60" y="365" width="0" height="30">
+      <animate attributeName="width" values="0;0;0;450;450;0;0;0" keyTimes="0;0.25;0.50;0.55;0.72;0.75;0.76;1" dur="14s" repeatCount="indefinite"/>
     </rect></clipPath>
-    <clipPath id="tc4"><rect x="60" y="525" width="0" height="30">
-      <animate attributeName="width" values="0;0;0;0;420;420;0;0" keyTimes="0;0.25;0.5;0.75;0.788;0.95;0.975;1" dur="16s" repeatCount="indefinite"/>
+    <clipPath id="tc4"><rect x="60" y="365" width="0" height="30">
+      <animate attributeName="width" values="0;0;0;0;450;450;0;0" keyTimes="0;0.25;0.50;0.75;0.80;0.97;1;1" dur="14s" repeatCount="indefinite"/>
     </rect></clipPath>
   </defs>
 
-  <rect width="900" height="1380" fill="url(#fade)"/>
+  <style>
+    .font-mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
+    .font-sans { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; }
+    @keyframes barDance { 0%, 100% { height: 4px; y: 22px; } 50% { height: 18px; y: 8px; } }
+    .eq-bar1 { animation: barDance 0.8s ease-in-out infinite; }
+    .eq-bar2 { animation: barDance 1.2s ease-in-out infinite 0.2s; }
+    .eq-bar3 { animation: barDance 0.7s ease-in-out infinite 0.4s; }
+    .eq-bar4 { animation: barDance 1.0s ease-in-out infinite 0.1s; }
+  </style>
 
-  <!-- ═══ امواج ═══ -->
-  <g>
-    <path d="M0,180 Q112.5,140 225,180 T450,180 T675,180 T900,180 T1125,180 T1350,180 T1575,180 T1800,180 L1800,0 L0,0 Z" fill="url(#waveG2)" opacity="0.7">
-      <animateTransform attributeName="transform" type="translate" from="0,0" to="-900,0" dur="18s" repeatCount="indefinite"/>
+  <!-- پس زمینه اصلی فشرده -->
+  <rect width="900" height="1080" rx="16" fill="url(#bgGrad)"/>
+  <rect x="1" y="1" width="898" height="1078" rx="16" fill="none" stroke="#238636" stroke-width="1.2" stroke-opacity="0.4"/>
+
+  <!-- هدر هماهنگ و امواج نئونی -->
+  <g opacity="0.6">
+    <path d="M0,70 Q225,40 450,70 T900,70 L900,0 L0,0 Z" fill="#2ea043" opacity="0.25">
+      <animateTransform attributeName="transform" type="translate" from="0,0" to="-450,0" dur="10s" repeatCount="indefinite"/>
     </path>
-    <path d="M0,150 Q112.5,110 225,150 T450,150 T675,150 T900,150 T1125,150 T1350,150 T1575,150 T1800,150 L1800,0 L0,0 Z" fill="url(#waveG1)">
-      <animateTransform attributeName="transform" type="translate" from="0,0" to="-900,0" dur="12s" repeatCount="indefinite"/>
+    <path d="M0,55 Q225,25 450,55 T900,55 L900,0 L0,0 Z" fill="url(#neonGreen)" opacity="0.3">
+      <animateTransform attributeName="transform" type="translate" from="0,0" to="-450,0" dur="6s" repeatCount="indefinite"/>
     </path>
-    <path d="M0,130 Q112.5,90 225,130 T450,130 T675,130 T900,130 T1125,130 T1350,130 T1575,130 T1800,130 L1800,0 L0,0 Z" fill="url(#waveG3)" opacity="0.45">
-      <animateTransform attributeName="transform" type="translate" from="0,0" to="-900,0" dur="8s" repeatCount="indefinite"/>
-    </path>
-    <text x="450" y="80" text-anchor="middle" font-family="'Segoe UI',Roboto,Arial,sans-serif" font-size="52" font-weight="800" fill="#ffffff" letter-spacing="1">I'm Hiva</text>
-    <text x="450" y="112" text-anchor="middle" font-family="'Segoe UI',Roboto,Arial,sans-serif" font-size="13" font-weight="600" fill="#d1f7e0" letter-spacing="4">DEVELOPER · CODER · DREAMER</text>
   </g>
 
-  <!-- ═══ کارت اصلی ═══ -->
-  <rect x="30" y="180" width="840" height="1160" rx="20" fill="#0d1117" fill-opacity="0.6" stroke="#238636" stroke-width="1.5"/>
-
-  <!-- ═══════════ ستون چپ ═══════════ -->
-  <text x="60" y="245" font-family="'Segoe UI',Roboto,Arial,sans-serif" font-size="42" font-weight="800" fill="#ffffff">Hiva </text>
-  <text x="178" y="245" font-family="'Segoe UI',Roboto,Arial,sans-serif" font-size="42" font-weight="800" fill="#8dffc2">Fourotan</text>
-  <line x1="60" y1="263" x2="555" y2="263" stroke="#238636" stroke-width="1.5"/>
-
-  <text x="60" y="300" font-family="'Segoe UI',Roboto,Arial,sans-serif" font-size="20" font-weight="700" fill="#7ee787">Software Developer</text>
-  <text x="60" y="326" font-family="'Segoe UI',Roboto,Arial,sans-serif" font-size="14" font-weight="500" fill="#56d364">Full-Stack · AI · Automation</text>
-
-  <!-- ═══ Hiva-OS ═══ -->
-  <svg x="40" y="345" width="500" height="136" viewBox="140 0 540 148" xmlns="http://www.w3.org/2000/svg">
-    <style>
-      @keyframes px-pulse { 0%,100% { opacity: 0.35 } 50% { opacity: 1 } }
-      .px { animation: px-pulse 2.4s ease-in-out infinite }
-    </style>
-    <g fill="#40c463">
-      <rect x="150" y="35" width="12" height="12" rx="2" class="px" style="animation-delay:0.02s"/>
-      <rect x="150" y="49" width="12" height="12" rx="2" class="px" style="animation-delay:0.04s"/>
-      <rect x="150" y="63" width="12" height="12" rx="2" class="px" style="animation-delay:0.06s"/>
-      <rect x="150" y="77" width="12" height="12" rx="2" class="px" style="animation-delay:0.08s"/>
-      <rect x="150" y="91" width="12" height="12" rx="2" class="px" style="animation-delay:0.10s"/>
-      <rect x="150" y="105" width="12" height="12" rx="2" class="px" style="animation-delay:0.12s"/>
-      <rect x="150" y="119" width="12" height="12" rx="2" class="px" style="animation-delay:0.14s"/>
-      <rect x="206" y="35" width="12" height="12" rx="2" class="px" style="animation-delay:0.16s"/>
-      <rect x="206" y="49" width="12" height="12" rx="2" class="px" style="animation-delay:0.18s"/>
-      <rect x="206" y="63" width="12" height="12" rx="2" class="px" style="animation-delay:0.20s"/>
-      <rect x="206" y="77" width="12" height="12" rx="2" class="px" style="animation-delay:0.22s"/>
-      <rect x="206" y="91" width="12" height="12" rx="2" class="px" style="animation-delay:0.24s"/>
-      <rect x="206" y="105" width="12" height="12" rx="2" class="px" style="animation-delay:0.26s"/>
-      <rect x="206" y="119" width="12" height="12" rx="2" class="px" style="animation-delay:0.28s"/>
-      <rect x="164" y="77" width="12" height="12" rx="2" class="px" style="animation-delay:0.30s"/>
-      <rect x="178" y="77" width="12" height="12" rx="2" class="px" style="animation-delay:0.32s"/>
-      <rect x="192" y="77" width="12" height="12" rx="2" class="px" style="animation-delay:0.34s"/>
-      <rect x="234" y="35" width="12" height="12" rx="2" class="px" style="animation-delay:0.36s"/>
-      <rect x="234" y="119" width="12" height="12" rx="2" class="px" style="animation-delay:0.38s"/>
-      <rect x="248" y="35" width="12" height="12" rx="2" class="px" style="animation-delay:0.40s"/>
-      <rect x="248" y="49" width="12" height="12" rx="2" class="px" style="animation-delay:0.42s"/>
-      <rect x="248" y="63" width="12" height="12" rx="2" class="px" style="animation-delay:0.44s"/>
-      <rect x="248" y="77" width="12" height="12" rx="2" class="px" style="animation-delay:0.46s"/>
-      <rect x="248" y="91" width="12" height="12" rx="2" class="px" style="animation-delay:0.48s"/>
-      <rect x="248" y="105" width="12" height="12" rx="2" class="px" style="animation-delay:0.50s"/>
-      <rect x="248" y="119" width="12" height="12" rx="2" class="px" style="animation-delay:0.52s"/>
-      <rect x="262" y="35" width="12" height="12" rx="2" class="px" style="animation-delay:0.54s"/>
-      <rect x="262" y="119" width="12" height="12" rx="2" class="px" style="animation-delay:0.56s"/>
-      <rect x="290" y="35" width="12" height="12" rx="2" class="px" style="animation-delay:0.58s"/>
-      <rect x="290" y="49" width="12" height="12" rx="2" class="px" style="animation-delay:0.60s"/>
-      <rect x="290" y="63" width="12" height="12" rx="2" class="px" style="animation-delay:0.62s"/>
-      <rect x="290" y="77" width="12" height="12" rx="2" class="px" style="animation-delay:0.64s"/>
-      <rect x="290" y="91" width="12" height="12" rx="2" class="px" style="animation-delay:0.66s"/>
-      <rect x="304" y="91" width="12" height="12" rx="2" class="px" style="animation-delay:0.68s"/>
-      <rect x="304" y="105" width="12" height="12" rx="2" class="px" style="animation-delay:0.70s"/>
-      <rect x="304" y="119" width="12" height="12" rx="2" class="px" style="animation-delay:0.72s"/>
-      <rect x="318" y="105" width="12" height="12" rx="2" class="px" style="animation-delay:0.74s"/>
-      <rect x="318" y="119" width="12" height="12" rx="2" class="px" style="animation-delay:0.76s"/>
-      <rect x="332" y="91" width="12" height="12" rx="2" class="px" style="animation-delay:0.78s"/>
-      <rect x="332" y="105" width="12" height="12" rx="2" class="px" style="animation-delay:0.80s"/>
-      <rect x="332" y="119" width="12" height="12" rx="2" class="px" style="animation-delay:0.82s"/>
-      <rect x="346" y="35" width="12" height="12" rx="2" class="px" style="animation-delay:0.84s"/>
-      <rect x="346" y="49" width="12" height="12" rx="2" class="px" style="animation-delay:0.86s"/>
-      <rect x="346" y="63" width="12" height="12" rx="2" class="px" style="animation-delay:0.88s"/>
-      <rect x="346" y="77" width="12" height="12" rx="2" class="px" style="animation-delay:0.90s"/>
-      <rect x="346" y="91" width="12" height="12" rx="2" class="px" style="animation-delay:0.92s"/>
-      <rect x="374" y="49" width="12" height="12" rx="2" class="px" style="animation-delay:0.94s"/>
-      <rect x="374" y="63" width="12" height="12" rx="2" class="px" style="animation-delay:0.96s"/>
-      <rect x="374" y="77" width="12" height="12" rx="2" class="px" style="animation-delay:0.98s"/>
-      <rect x="374" y="91" width="12" height="12" rx="2" class="px" style="animation-delay:1.00s"/>
-      <rect x="374" y="105" width="12" height="12" rx="2" class="px" style="animation-delay:1.02s"/>
-      <rect x="374" y="119" width="12" height="12" rx="2" class="px" style="animation-delay:1.04s"/>
-      <rect x="388" y="35" width="12" height="12" rx="2" class="px" style="animation-delay:1.06s"/>
-      <rect x="388" y="77" width="12" height="12" rx="2" class="px" style="animation-delay:1.08s"/>
-      <rect x="402" y="35" width="12" height="12" rx="2" class="px" style="animation-delay:1.10s"/>
-      <rect x="402" y="77" width="12" height="12" rx="2" class="px" style="animation-delay:1.12s"/>
-      <rect x="416" y="35" width="12" height="12" rx="2" class="px" style="animation-delay:1.14s"/>
-      <rect x="416" y="77" width="12" height="12" rx="2" class="px" style="animation-delay:1.16s"/>
-      <rect x="430" y="49" width="12" height="12" rx="2" class="px" style="animation-delay:1.18s"/>
-      <rect x="430" y="63" width="12" height="12" rx="2" class="px" style="animation-delay:1.20s"/>
-      <rect x="430" y="77" width="12" height="12" rx="2" class="px" style="animation-delay:1.22s"/>
-      <rect x="430" y="91" width="12" height="12" rx="2" class="px" style="animation-delay:1.24s"/>
-      <rect x="430" y="105" width="12" height="12" rx="2" class="px" style="animation-delay:1.26s"/>
-      <rect x="430" y="119" width="12" height="12" rx="2" class="px" style="animation-delay:1.28s"/>
-      <rect x="458" y="77" width="12" height="12" rx="2" class="px" style="animation-delay:1.30s"/>
-      <rect x="472" y="77" width="12" height="12" rx="2" class="px" style="animation-delay:1.32s"/>
-      <rect x="486" y="77" width="12" height="12" rx="2" class="px" style="animation-delay:1.34s"/>
-      <rect x="514" y="49" width="12" height="12" rx="2" class="px" style="animation-delay:1.36s"/>
-      <rect x="514" y="63" width="12" height="12" rx="2" class="px" style="animation-delay:1.38s"/>
-      <rect x="514" y="77" width="12" height="12" rx="2" class="px" style="animation-delay:1.40s"/>
-      <rect x="514" y="91" width="12" height="12" rx="2" class="px" style="animation-delay:1.42s"/>
-      <rect x="514" y="105" width="12" height="12" rx="2" class="px" style="animation-delay:1.44s"/>
-      <rect x="570" y="49" width="12" height="12" rx="2" class="px" style="animation-delay:1.46s"/>
-      <rect x="570" y="63" width="12" height="12" rx="2" class="px" style="animation-delay:1.48s"/>
-      <rect x="570" y="77" width="12" height="12" rx="2" class="px" style="animation-delay:1.50s"/>
-      <rect x="570" y="91" width="12" height="12" rx="2" class="px" style="animation-delay:1.52s"/>
-      <rect x="570" y="105" width="12" height="12" rx="2" class="px" style="animation-delay:1.54s"/>
-      <rect x="528" y="35" width="12" height="12" rx="2" class="px" style="animation-delay:1.56s"/>
-      <rect x="528" y="119" width="12" height="12" rx="2" class="px" style="animation-delay:1.58s"/>
-      <rect x="542" y="35" width="12" height="12" rx="2" class="px" style="animation-delay:1.60s"/>
-      <rect x="542" y="119" width="12" height="12" rx="2" class="px" style="animation-delay:1.62s"/>
-      <rect x="556" y="35" width="12" height="12" rx="2" class="px" style="animation-delay:1.64s"/>
-      <rect x="556" y="119" width="12" height="12" rx="2" class="px" style="animation-delay:1.66s"/>
-      <rect x="598" y="35" width="12" height="12" rx="2" class="px" style="animation-delay:1.68s"/>
-      <rect x="598" y="49" width="12" height="12" rx="2" class="px" style="animation-delay:1.70s"/>
-      <rect x="598" y="63" width="12" height="12" rx="2" class="px" style="animation-delay:1.72s"/>
-      <rect x="598" y="119" width="12" height="12" rx="2" class="px" style="animation-delay:1.74s"/>
-      <rect x="612" y="35" width="12" height="12" rx="2" class="px" style="animation-delay:1.76s"/>
-      <rect x="612" y="77" width="12" height="12" rx="2" class="px" style="animation-delay:1.78s"/>
-      <rect x="612" y="119" width="12" height="12" rx="2" class="px" style="animation-delay:1.80s"/>
-      <rect x="626" y="35" width="12" height="12" rx="2" class="px" style="animation-delay:1.82s"/>
-      <rect x="626" y="77" width="12" height="12" rx="2" class="px" style="animation-delay:1.84s"/>
-      <rect x="626" y="119" width="12" height="12" rx="2" class="px" style="animation-delay:1.86s"/>
-      <rect x="640" y="35" width="12" height="12" rx="2" class="px" style="animation-delay:1.88s"/>
-      <rect x="640" y="77" width="12" height="12" rx="2" class="px" style="animation-delay:1.90s"/>
-      <rect x="640" y="119" width="12" height="12" rx="2" class="px" style="animation-delay:1.92s"/>
-      <rect x="654" y="35" width="12" height="12" rx="2" class="px" style="animation-delay:1.94s"/>
-      <rect x="654" y="91" width="12" height="12" rx="2" class="px" style="animation-delay:1.96s"/>
-      <rect x="654" y="105" width="12" height="12" rx="2" class="px" style="animation-delay:1.98s"/>
-      <rect x="654" y="119" width="12" height="12" rx="2" class="px" style="animation-delay:2.00s"/>
-    </g>
-  </svg>
-
-  <!-- ═══ تایپینگ ═══ -->
-  <text x="60" y="545" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="18" font-weight="700" fill="#8dffc2" clip-path="url(#tc1)">Hi 👋 I'm Hiva</text>
-  <text x="60" y="545" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="18" font-weight="700" fill="#8dffc2" clip-path="url(#tc2)">Full-Stack Developer</text>
-  <text x="60" y="545" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="18" font-weight="700" fill="#8dffc2" clip-path="url(#tc3)">Open Source Enthusiast</text>
-  <text x="60" y="545" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="18" font-weight="700" fill="#8dffc2" clip-path="url(#tc4)">Building cool stuff 🚀</text>
-  <rect x="432" y="528" width="2" height="20" fill="#8dffc2">
-    <animate attributeName="opacity" values="1;0;1" dur="1s" repeatCount="indefinite"/>
-  </rect>
-
-  <text x="60" y="610" font-family="'Segoe UI',Roboto,Arial,sans-serif" font-size="13" fill="#c9d1d9">I build web applications, explore AI-powered tools,</text>
-  <text x="60" y="630" font-family="'Segoe UI',Roboto,Arial,sans-serif" font-size="13" fill="#c9d1d9">and craft clean, efficient code. Currently a high</text>
-  <text x="60" y="650" font-family="'Segoe UI',Roboto,Arial,sans-serif" font-size="13" fill="#c9d1d9">school student passionate about open source.</text>
-
-  <text x="60" y="690" font-family="'Segoe UI',Roboto,Arial,sans-serif" font-size="12" font-style="italic" fill="#8dffc2">"Code is my instrument, GitHub is my stage."</text>
-
-  <!-- ═══════════ ستون راست ═══════════ -->
-  <line x1="600" y1="210" x2="600" y2="710" stroke="#238636" stroke-width="1"/>
-  <text x="630" y="238" font-family="'Segoe UI',Roboto,Arial,sans-serif" font-size="12" font-weight="700" fill="#8dffc2" letter-spacing="1.5">AVAILABLE WORLDWIDE</text>
-  <line x1="630" y1="252" x2="845" y2="252" stroke="#238636" stroke-width="1"/>
-
-  <text x="630" y="296" font-family="'Segoe UI',Roboto,Arial,sans-serif" font-size="12" font-weight="700" fill="#56d364">LOCATION</text>
-  <text x="630" y="316" font-family="'Segoe UI',Roboto,Arial,sans-serif" font-size="13" fill="#c9d1d9">Iran</text>
-
-  <text x="630" y="362" font-family="'Segoe UI',Roboto,Arial,sans-serif" font-size="12" font-weight="700" fill="#56d364">TIMEZONE</text>
-  <text x="630" y="382" font-family="'Segoe UI',Roboto,Arial,sans-serif" font-size="13" fill="#c9d1d9">Asia/Tehran</text>
-
-  <text x="630" y="428" font-family="'Segoe UI',Roboto,Arial,sans-serif" font-size="12" font-weight="700" fill="#56d364">FOCUS</text>
-  <text x="630" y="448" font-family="'Segoe UI',Roboto,Arial,sans-serif" font-size="13" fill="#c9d1d9">Web · AI</text>
-  <text x="630" y="468" font-family="'Segoe UI',Roboto,Arial,sans-serif" font-size="13" fill="#c9d1d9">Open Source</text>
-
-  <text x="630" y="514" font-family="'Segoe UI',Roboto,Arial,sans-serif" font-size="12" font-weight="700" fill="#56d364">STATUS</text>
-  <text x="630" y="534" font-family="'Segoe UI',Roboto,Arial,sans-serif" font-size="13" fill="#c9d1d9">Available for collab</text>
-
-  <text x="630" y="580" font-family="'Segoe UI',Roboto,Arial,sans-serif" font-size="12" font-weight="700" fill="#56d364">LEARNING</text>
-  <text x="630" y="600" font-family="'Segoe UI',Roboto,Arial,sans-serif" font-size="13" fill="#c9d1d9">TypeScript · AI</text>
-
-  <!-- ═══════════════════════════════════════════════════════ -->
-  <!--              💼 FEATURED PROJECTS                       -->
-  <!-- ═══════════════════════════════════════════════════════ -->
-  <line x1="60" y1="740" x2="845" y2="740" stroke="#238636" stroke-width="1"/>
-  <text x="450" y="782" text-anchor="middle" font-family="'Segoe UI',Roboto,Arial,sans-serif" font-size="20" font-weight="700" fill="#8dffc2">💼 Featured Projects</text>
-
-  <!-- پروژه ۱ -->
-  <rect x="100" y="810" width="220" height="46" rx="6" fill="#161b22" stroke="#238636" stroke-width="1"/>
-  <text x="210" y="839" text-anchor="middle" font-family="'Segoe UI',Roboto,Arial,sans-serif" font-size="14" font-weight="600" fill="#8dffc2">🐧 Ubuntu 26.04</text>
-
-  <!-- پروژه ۲ -->
-  <rect x="340" y="810" width="220" height="46" rx="6" fill="#161b22" stroke="#238636" stroke-width="1"/>
-  <text x="450" y="839" text-anchor="middle" font-family="'Segoe UI',Roboto,Arial,sans-serif" font-size="14" font-weight="600" fill="#8dffc2">🍎 Mac OS 26</text>
-
-  <!-- پروژه ۳ -->
-  <rect x="580" y="810" width="220" height="46" rx="6" fill="#161b22" stroke="#238636" stroke-width="1"/>
-  <text x="690" y="839" text-anchor="middle" font-family="'Segoe UI',Roboto,Arial,sans-serif" font-size="14" font-weight="600" fill="#8dffc2">🎮 Pixel Games</text>
-
-  <!-- ═══════════════════════════════════════════════════════ -->
-  <!--              🏆 ABOUT ME IN BADGES                      -->
-  <!-- ═══════════════════════════════════════════════════════ -->
-  <line x1="60" y1="900" x2="845" y2="900" stroke="#238636" stroke-width="1"/>
-  <text x="450" y="942" text-anchor="middle" font-family="'Segoe UI',Roboto,Arial,sans-serif" font-size="20" font-weight="700" fill="#8dffc2">🏆 About Me in Badges</text>
-
-  <!-- بج‌ها — ۵ تا در یک ردیف -->
-  <rect x="59" y="970" width="150" height="38" rx="6" fill="#161b22" stroke="#238636" stroke-width="1"/>
-  <text x="134" y="994" text-anchor="middle" font-family="'Segoe UI',Roboto,Arial,sans-serif" font-size="13" font-weight="600" fill="#8dffc2">🎻 Violinist</text>
-
-  <rect x="217" y="970" width="150" height="38" rx="6" fill="#161b22" stroke="#238636" stroke-width="1"/>
-  <text x="292" y="994" text-anchor="middle" font-family="'Segoe UI',Roboto,Arial,sans-serif" font-size="13" font-weight="600" fill="#7ee787">🎓 Science Lover</text>
-
-  <rect x="375" y="970" width="150" height="38" rx="6" fill="#161b22" stroke="#238636" stroke-width="1"/>
-  <text x="450" y="994" text-anchor="middle" font-family="'Segoe UI',Roboto,Arial,sans-serif" font-size="13" font-weight="600" fill="#56d364">🚀 Young Dev</text>
-
-  <rect x="533" y="970" width="150" height="38" rx="6" fill="#161b22" stroke="#238636" stroke-width="1"/>
-  <text x="608" y="994" text-anchor="middle" font-family="'Segoe UI',Roboto,Arial,sans-serif" font-size="13" font-weight="600" fill="#8dffc2">☕ Coffee</text>
-
-  <rect x="691" y="970" width="150" height="38" rx="6" fill="#161b22" stroke="#238636" stroke-width="1"/>
-  <text x="766" y="994" text-anchor="middle" font-family="'Segoe UI',Roboto,Arial,sans-serif" font-size="13" font-weight="600" fill="#7ee787">🌙 Night Owl</text>
-
-  <!-- ═══════════════════════════════════════════════════════ -->
-  <!--              🏢 OUR ORGANIZATION                        -->
-  <!-- ═══════════════════════════════════════════════════════ -->
-  <line x1="60" y1="1050" x2="845" y2="1050" stroke="#238636" stroke-width="1"/>
-  <text x="450" y="1092" text-anchor="middle" font-family="'Segoe UI',Roboto,Arial,sans-serif" font-size="20" font-weight="700" fill="#8dffc2">🏢 Our Organization</text>
-
-  <rect x="300" y="1120" width="300" height="46" rx="6" fill="#161b22" stroke="#238636" stroke-width="1"/>
-  <text x="450" y="1149" text-anchor="middle" font-family="'Segoe UI',Roboto,Arial,sans-serif" font-size="14" font-weight="600" fill="#8dffc2">🚀 Karma team</text>
-
-  <text x="450" y="1200" text-anchor="middle" font-family="'Segoe UI',Roboto,Arial,sans-serif" font-size="12" font-style="italic" fill="#8b949e">💡 Me and my friends built a team — crafting cool projects together!</text>
-
-  <!-- ═══ امضا ═══ -->
-  <line x1="60" y1="1240" x2="845" y2="1240" stroke="#238636" stroke-width="1"/>
-  <text x="60" y="1270" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="12" fill="#56d364">
-    <tspan fill="#8dffc2">$</tspan> Hiva-OS v1.0 · Built with code &amp; rhythm 🎻
-  </text>
-  <circle cx="845" cy="1265" r="4" fill="#8dffc2">
-    <animate attributeName="opacity" values="1;0.15;1" dur="1.4s" repeatCount="indefinite"/>
+  <!-- سربرگ مینیمال بالا -->
+  <text x="50" y="55" class="font-sans" font-size="24" font-weight="900" fill="#ffffff" letter-spacing="0.5">HIVA<tspan fill="#8dffc2">.DEV</tspan></text>
+  <rect x="710" y="38" width="140" height="26" rx="13" fill="#161b22" stroke="#238636" stroke-width="1"/>
+  <circle cx="725" cy="51" r="4" fill="#3fb950">
+    <animate attributeName="opacity" values="1;0.3;1" dur="2s" repeatCount="indefinite"/>
   </circle>
+  <text x="736" y="55" class="font-sans" font-size="11" font-weight="600" fill="#8dffc2">ACTIVE FOR COLLAB</text>
+
+  <!-- خط جداکننده بالا -->
+  <line x1="50" y1="85" x2="850" y2="85" stroke="#238636" stroke-opacity="0.3"/>
+
+  <!-- کارت معرفی و مشخصات اصلی -->
+  <g transform="translate(50, 110)">
+    <!-- نام و جایگاه شغلی -->
+    <text x="0" y="38" class="font-sans" font-size="38" font-weight="800" fill="#ffffff">Hiva <tspan fill="#8dffc2">Fourotan</tspan></text>
+    <text x="0" y="68" class="font-sans" font-size="16" font-weight="600" fill="#7ee787">Software Developer &amp; Tech Explorer</text>
+    <text x="0" y="90" class="font-sans" font-size="13" fill="#8b949e">Building clean web systems, experimenting with AI &amp; playing acoustic strings 🎻</text>
+
+    <!-- وضعیت گیت‌هاب و فکوس کنونی -->
+    <rect x="0" y="115" width="480" height="70" rx="8" fill="#161b22" stroke="#30363d"/>
+    <text x="16" y="140" class="font-mono" font-size="12" fill="#8b949e">// CURRENT CORE FOCUS</text>
+    <text x="16" y="165" class="font-mono" font-size="14" font-weight="600" fill="#d1f7e0">⚡ Full-Stack TS · Deep Learning · Open Source</text>
+
+    <!-- تایپ‌رایتر مدرن -->
+    <rect x="0" y="200" width="480" height="42" rx="8" fill="#0b110e" stroke="#238636" stroke-width="1.2"/>
+    <text x="16" y="226" class="font-mono" font-size="13" font-weight="700" fill="#8dffc2" clip-path="url(#tc1)">&gt; console.log("Hello, World!");</text>
+    <text x="16" y="226" class="font-mono" font-size="13" font-weight="700" fill="#8dffc2" clip-path="url(#tc2)">&gt; Hiva.status = "Building cool stuff 🚀";</text>
+    <text x="16" y="226" class="font-mono" font-size="13" font-weight="700" fill="#8dffc2" clip-path="url(#tc3)">&gt; NASA 101 Graduate &amp; Space Curious 🪐</text>
+    <text x="16" y="226" class="font-mono" font-size="13" font-weight="700" fill="#8dffc2" clip-path="url(#tc4)">&gt; Playing violin while codes compile 🎻</text>
+    
+    <!-- پنل Quick Specs سمت راست -->
+    <g transform="translate(510, 0)">
+      <rect x="0" y="0" width="290" height="242" rx="10" fill="#161b22" stroke="#238636" stroke-width="1" stroke-opacity="0.5"/>
+      <text x="20" y="32" class="font-sans" font-size="13" font-weight="700" fill="#8dffc2" letter-spacing="1">QUICK SPECS</text>
+      
+      <text x="20" y="65" class="font-sans" font-size="11" font-weight="600" fill="#7ee787">LOCATION / TZ</text>
+      <text x="20" y="83" class="font-sans" font-size="13" fill="#e6edf3">Iran 🇮🇷 · Asia/Tehran (UTC+3:30)</text>
+
+      <text x="20" y="118" class="font-sans" font-size="11" font-weight="600" fill="#7ee787">CORE TEAM</text>
+      <text x="20" y="136" class="font-sans" font-size="13" fill="#e6edf3">Karma Team (Founding Member)</text>
+
+      <text x="20" y="171" class="font-sans" font-size="11" font-weight="600" fill="#7ee787">KEY BADGES &amp; HONORS</text>
+      <text x="20" y="190" class="font-sans" font-size="12" font-weight="700" fill="#58a6ff">🌟 NASA 101 Achievement</text>
+      <text x="20" y="210" class="font-sans" font-size="12" fill="#c9d1d9">🎻 Violinist · 🌙 Night Owl Coder</text>
+    </g>
+  </g>
+
+  <!-- ═══════════════════════════════════════════════════════ -->
+  <!--        🎵 SPOTIFY WIDGET: Because of You (to unknown)  -->
+  <!-- ═══════════════════════════════════════════════════════ -->
+  <g transform="translate(50, 385)">
+    <!-- اختصاصی: نشان بالای پلیر -->
+    <text x="4" y="-8" class="font-mono" font-size="12" font-weight="600" fill="#8dffc2" letter-spacing="1.5">to unknown</text>
+
+    <!-- بدنه کارت پلیر -->
+    <rect x="0" y="4" width="800" height="106" rx="12" fill="url(#spotifyCard)" stroke="#1db954" stroke-width="1.2"/>
+
+    <!-- کاور آلبوم کریس رعا (طراحی شیک نئونی) -->
+    <rect x="15" y="19" width="76" height="76" rx="8" fill="#1c2520"/>
+    <!-- آیکون دیسک و نت -->
+    <circle cx="53" cy="57" r="28" fill="#111" stroke="#333" stroke-width="2"/>
+    <circle cx="53" cy="57" r="10" fill="#1db954" opacity="0.8"/>
+    <circle cx="53" cy="57" r="3" fill="#fff"/>
+
+    <!-- اطلاعات آهنگ -->
+    <text x="105" y="45" class="font-sans" font-size="16" font-weight="700" fill="#ffffff">Because of You</text>
+    <text x="105" y="67" class="font-sans" font-size="13" fill="#8b949e">Chris Rea — Road to Hell Tracks</text>
+
+    <!-- اکولایزر متحرک Spotify -->
+    <g transform="translate(105, 78)" fill="#1db954">
+      <rect x="0" y="8" width="3" height="14" rx="1.5" class="eq-bar1"/>
+      <rect x="5" y="4" width="3" height="18" rx="1.5" class="eq-bar2"/>
+      <rect x="10" y="10" width="3" height="12" rx="1.5" class="eq-bar3"/>
+      <rect x="15" y="6" width="3" height="16" rx="1.5" class="eq-bar4"/>
+    </g>
+    <text x="130" y="93" class="font-mono" font-size="11" fill="#1db954">Playing on Spotify</text>
+
+    <!-- کنترل‌های مدیا (Play / Next / Prev) -->
+    <g transform="translate(420, 32)">
+      <!-- قبلی -->
+      <path d="M0,14 L8,8 L8,20 Z M8,14 L16,8 L16,20 Z" fill="#8b949e"/>
+      <!-- دکمه پلی -->
+      <circle cx="42" cy="14" r="16" fill="#1db954"/>
+      <polygon points="38,8 49,14 38,20" fill="#000000"/>
+      <!-- بعدی -->
+      <path d="M68,8 L68,20 L76,14 Z M76,8 L76,20 L84,14 Z" fill="#8b949e"/>
+    </g>
+
+    <!-- نوار زمان و پیشرفت موزیک -->
+    <g transform="translate(350, 78)">
+      <text x="-32" y="5" class="font-mono" font-size="10" fill="#8b949e">01:42</text>
+      <!-- نوار کل -->
+      <rect x="0" y="0" width="220" height="4" rx="2" fill="#30363d"/>
+      <!-- نوار پر شده -->
+      <rect x="0" y="0" width="95" height="4" rx="2" fill="#1db954"/>
+      <circle cx="95" cy="2" r="4" fill="#ffffff"/>
+      <text x="228" y="5" class="font-mono" font-size="10" fill="#8b949e">03:47</text>
+    </g>
+
+    <!-- ولوم صدا (Volume Controller) -->
+    <g transform="translate(680, 52)">
+      <!-- آیکون بلندگو -->
+      <path d="M0,8 L4,8 L9,3 L9,17 L4,12 L0,12 Z" fill="#8b949e"/>
+      <path d="M11,6 Q14,10 11,14" fill="none" stroke="#8b949e" stroke-width="1.5"/>
+      <rect x="18" y="8" width="70" height="4" rx="2" fill="#30363d"/>
+      <rect x="18" y="8" width="46" height="4" rx="2" fill="#8dffc2"/>
+      <circle cx="64" cy="10" r="3" fill="#ffffff"/>
+    </g>
+  </g>
+
+  <!-- ═══════════════════════════════════════════════════════ -->
+  <!--           🚀 PROJECTS & ACHIEVEMENTS                   -->
+  <!-- ═══════════════════════════════════════════════════════ -->
+  <g transform="translate(50, 525)">
+    <!-- سربرگ پروژه‌ها -->
+    <text x="0" y="20" class="font-sans" font-size="16" font-weight="700" fill="#8dffc2">🛠️ Featured Builds &amp; Milestones</text>
+
+    <!-- کارت ۱: اچیومنت ناسا -->
+    <g transform="translate(0, 38)">
+      <rect width="255" height="110" rx="10" fill="#161b22" stroke="#238636" stroke-width="1"/>
+      <rect x="12" y="12" width="32" height="32" rx="6" fill="#0c2d48"/>
+      <text x="28" y="34" font-size="16" text-anchor="middle">🪐</text>
+      <text x="54" y="28" class="font-sans" font-size="14" font-weight="700" fill="#ffffff">NASA 101 Award</text>
+      <text x="54" y="44" class="font-sans" font-size="11" fill="#58a6ff">Open Science Certified</text>
+      <text x="14" y="74" class="font-sans" font-size="11" fill="#8b949e">Space data exploration, scientific computing &amp; planetary research tools.</text>
+      <circle cx="235" cy="22" r="3" fill="#388bfd"/>
+    </g>
+
+    <!-- کارت ۲: سیستم اوبونتو -->
+    <g transform="translate(272, 38)">
+      <rect width="255" height="110" rx="10" fill="#161b22" stroke="#238636" stroke-width="1"/>
+      <rect x="12" y="12" width="32" height="32" rx="6" fill="#2c1a16"/>
+      <text x="28" y="34" font-size="16" text-anchor="middle">🐧</text>
+      <text x="54" y="28" class="font-sans" font-size="14" font-weight="700" fill="#ffffff">Ubuntu 26.04 OS</text>
+      <text x="54" y="44" class="font-sans" font-size="11" fill="#7ee787">Web Desktop Simulation</text>
+      <text x="14" y="74" class="font-sans" font-size="11" fill="#8b949e">Interactive browser environment with desktop UI, terminal and app manager.</text>
+      <circle cx="235" cy="22" r="3" fill="#2ea043"/>
+    </g>
+
+    <!-- کارت ۳: مک‌او اس -->
+    <g transform="translate(545, 38)">
+      <rect width="255" height="110" rx="10" fill="#161b22" stroke="#238636" stroke-width="1"/>
+      <rect x="12" y="12" width="32" height="32" rx="6" fill="#1e222a"/>
+      <text x="28" y="34" font-size="16" text-anchor="middle">🍎</text>
+      <text x="54" y="28" class="font-sans" font-size="14" font-weight="700" fill="#ffffff">Mac OS 26 Concept</text>
+      <text x="54" y="44" class="font-sans" font-size="11" fill="#7ee787">Interactive Web System</text>
+      <text x="14" y="74" class="font-sans" font-size="11" fill="#8b949e">Liquid glass animations, window tiling and smooth responsive performance.</text>
+      <circle cx="235" cy="22" r="3" fill="#2ea043"/>
+    </g>
+
+    <!-- کارت ۴: گیم‌های پیکسلی -->
+    <g transform="translate(0, 160)">
+      <rect width="390" height="85" rx="10" fill="#161b22" stroke="#238636" stroke-width="1"/>
+      <text x="20" y="32" class="font-sans" font-size="14" font-weight="700" fill="#ffffff">🎮 Pixel Games Suite</text>
+      <text x="20" y="52" class="font-sans" font-size="11" fill="#8b949e">Pure JavaScript &amp; Canvas retro engines with chiptune audio &amp; physics.</text>
+      <text x="20" y="70" class="font-mono" font-size="11" fill="#8dffc2">TypeScript · Canvas API · WebAudio</text>
+    </g>
+
+    <!-- کارت ۵: کارما تیم -->
+    <g transform="translate(410, 160)">
+      <rect width="390" height="85" rx="10" fill="#161b22" stroke="#238636" stroke-width="1"/>
+      <text x="20" y="32" class="font-sans" font-size="14" font-weight="700" fill="#ffffff">🚀 Karma Team Ecosystem</text>
+      <text x="20" y="52" class="font-sans" font-size="11" fill="#8b949e">A syndicate of young developers engineering next-gen open source applications.</text>
+      <text x="20" y="70" class="font-mono" font-size="11" fill="#8dffc2">Collaborative Hub · Research &amp; Deploy</text>
+    </g>
+  </g>
+
+  <!-- ═══════════════════════════════════════════════════════ -->
+  <!--           🏆 BADGES (فشرده و شیک در یک خط)              -->
+  <!-- ═══════════════════════════════════════════════════════ -->
+  <g transform="translate(50, 810)">
+    <text x="0" y="16" class="font-sans" font-size="14" font-weight="700" fill="#8dffc2">🏷️ Core Identity</text>
+
+    <g transform="translate(0, 30)">
+      <!-- نشان ۱ -->
+      <rect x="0" y="0" width="145" height="34" rx="6" fill="#161b22" stroke="#238636" stroke-width="1"/>
+      <text x="72" y="21" class="font-sans" font-size="12" font-weight="600" fill="#8dffc2" text-anchor="middle">🎻 Violin Player</text>
+
+      <!-- نشان ۲ -->
+      <rect x="160" y="0" width="165" height="34" rx="6" fill="#161b22" stroke="#238636" stroke-width="1"/>
+      <text x="242" y="21" class="font-sans" font-size="12" font-weight="600" fill="#7ee787" text-anchor="middle">🚀 Young Researcher</text>
+
+      <!-- نشان ۳ -->
+      <rect x="340" y="0" width="140" height="34" rx="6" fill="#161b22" stroke="#238636" stroke-width="1"/>
+      <text x="410" y="21" class="font-sans" font-size="12" font-weight="600" fill="#56d364" text-anchor="middle">☕ Clean Architect</text>
+
+      <!-- نشان ۴ -->
+      <rect x="495" y="0" width="145" height="34" rx="6" fill="#161b22" stroke="#238636" stroke-width="1"/>
+      <text x="567" y="21" class="font-sans" font-size="12" font-weight="600" fill="#8dffc2" text-anchor="middle">🌙 Night Owl</text>
+
+      <!-- نشان ۵ -->
+      <rect x="655" y="0" width="145" height="34" rx="6" fill="#161b22" stroke="#238636" stroke-width="1"/>
+      <text x="727" y="21" class="font-sans" font-size="12" font-weight="600" fill="#58a6ff" text-anchor="middle">🪐 Space Buff</text>
+    </g>
+  </g>
+
+  <!-- ═══ فوتر ترمینالی یکپارچه ═══ -->
+  <line x1="50" y1="910" x2="850" y2="910" stroke="#238636" stroke-opacity="0.3"/>
+
+  <g transform="translate(50, 940)">
+    <text x="0" y="0" class="font-mono" font-size="13" fill="#8dffc2">
+      <tspan fill="#3fb950">$</tspan> hiva --status "Code is my instrument, GitHub is my stage"
+    </text>
+    <text x="0" y="24" class="font-sans" font-size="12" fill="#8b949e">
+      Hiva-OS Kernel v2.5 · Configured with TypeScript, Violin strings &amp; NASA Astrophysics curiosity.
+    </text>
+    <!-- چراغ ضربان‌دار -->
+    <circle cx="795" cy="0" r="5" fill="#3fb950">
+      <animate attributeName="opacity" values="1;0.2;1" dur="1.2s" repeatCount="indefinite"/>
+    </circle>
+  </g>
 </svg>
